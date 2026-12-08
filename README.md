@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="docs/assets/icon.png" width="128" alt="Layover Buddy app icon">
+
 # layover buddy
 
 **eat well and sleep close on your layover.**
