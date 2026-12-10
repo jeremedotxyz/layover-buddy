@@ -58,10 +58,7 @@ struct RestaurantDetailView: View {
 
     private var heroSection: some View {
         ZStack(alignment: .bottomLeading) {
-            Rectangle()
-                .fill(Color.teSurface)
-                .frame(maxWidth: .infinity)
-                .frame(height: 240)
+            RestaurantDetailHero(restaurant: restaurant)
 
             LinearGradient(
                 colors: [.clear, Color.teBackground.opacity(0.95)],
