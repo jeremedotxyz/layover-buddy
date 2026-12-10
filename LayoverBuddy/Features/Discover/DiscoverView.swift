@@ -147,8 +147,9 @@ struct DiscoverView: View {
         Button(action: { selectedRestaurant = restaurant }) {
             VStack(alignment: .leading, spacing: 0) {
                 ZStack(alignment: .bottomLeading) {
-                    // Cuisine color hero tile
-                    CuisineHeroTile(cuisine: restaurant.cuisine, height: 220)
+                    // Actual restaurant photo — falls back to the cuisine
+                    // color hero tile when no photo is bundled.
+                    RestaurantPhotoHero(restaurant: restaurant, height: 220)
 
                     // Gradient overlay
                     LinearGradient(

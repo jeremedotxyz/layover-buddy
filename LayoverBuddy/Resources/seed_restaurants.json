@@ -21,6 +21,10 @@
     "walkMinutesFromSecurity": 10,
     "latitude": 33.6397,
     "longitude": -84.4457,
+    "logoURL": "one-flew-south-logo.png",
+    "photoURLs": [
+      "atl-one-flew-south-photo.jpg"
+    ],
     "isMobileOrder": false,
     "isLocalFavorite": true,
     "isCelebrityChef": false,
@@ -100,6 +104,7 @@
     "walkMinutesFromSecurity": 7,
     "latitude": 33.64,
     "longitude": -84.442,
+    "logoURL": "paschals-logo.jpg",
     "isMobileOrder": false,
     "isLocalFavorite": true,
     "isCelebrityChef": false,
@@ -178,6 +183,7 @@
     "walkMinutesFromSecurity": 8,
     "latitude": 33.6409,
     "longitude": -84.4393,
+    "logoURL": "low-country-new-southern-cuisine-logo.jpg",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -258,6 +264,7 @@
     "walkMinutesFromSecurity": 9,
     "latitude": 33.6395,
     "longitude": -84.444,
+    "logoURL": "chicken-and-beer-logo.png",
     "isMobileOrder": false,
     "isLocalFavorite": true,
     "isCelebrityChef": true,
@@ -338,6 +345,7 @@
     "walkMinutesFromSecurity": 9,
     "latitude": 33.6412,
     "longitude": -84.439,
+    "logoURL": "varasanos-pizzeria-logo.jpg",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -416,6 +424,7 @@
     "walkMinutesFromSecurity": 12,
     "latitude": 33.6408,
     "longitude": -84.432,
+    "logoURL": "bantam-and-biddy-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -495,6 +504,7 @@
     "walkMinutesFromSecurity": 16,
     "latitude": 33.6398,
     "longitude": -84.4245,
+    "logoURL": "johnnys-chicken-waffles-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -573,6 +583,7 @@
     "walkMinutesFromSecurity": 12,
     "latitude": 33.6431,
     "longitude": -84.4358,
+    "logoURL": "sweetwater-bar-grill-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -651,6 +662,7 @@
     "walkMinutesFromSecurity": 14,
     "latitude": 33.6416,
     "longitude": -84.4293,
+    "logoURL": "mustard-seed-bbq-logo.jpg",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -729,6 +741,7 @@
     "walkMinutesFromSecurity": 11,
     "latitude": 33.6422,
     "longitude": -84.4391,
+    "logoURL": "cat-coras-kitchen-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -808,6 +821,7 @@
     "walkMinutesFromSecurity": 5,
     "latitude": 33.641,
     "longitude": -84.4418,
+    "logoURL": "grindhouse-killer-burgers-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -886,6 +900,7 @@
     "walkMinutesFromSecurity": 12,
     "latitude": 33.6405,
     "longitude": -84.4325,
+    "logoURL": "the-original-el-taco-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -1272,6 +1287,7 @@
     "walkMinutesFromSecurity": 15,
     "latitude": 33.6408,
     "longitude": -84.429,
+    "logoURL": "terrapin-taphouse-logo.jpg",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -1426,6 +1442,7 @@
     "walkMinutesFromSecurity": 12,
     "latitude": 33.6403,
     "longitude": -84.4328,
+    "logoURL": "umaizushi-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -1504,6 +1521,7 @@
     "walkMinutesFromSecurity": 19,
     "latitude": 33.6401,
     "longitude": -84.4196,
+    "logoURL": "lorena-garcia-tapas-atlanta-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -1584,6 +1602,10 @@
     "walkMinutesFromSecurity": 5,
     "latitude": 41.9743,
     "longitude": -87.9078,
+    "logoURL": "tortas-frontera-logo.png",
+    "photoURLs": [
+      "ord-tortas-frontera-photo.jpg"
+    ],
     "isMobileOrder": true,
     "isLocalFavorite": true,
     "isCelebrityChef": true,
@@ -1664,6 +1686,7 @@
     "walkMinutesFromSecurity": 8,
     "latitude": 41.9748,
     "longitude": -87.9065,
+    "logoURL": "publican-tavern-logo.png",
     "isMobileOrder": false,
     "isLocalFavorite": true,
     "isCelebrityChef": false,
@@ -1738,6 +1761,7 @@
     "isQuickBite": false,
     "latitude": 41.974,
     "longitude": -87.9125,
+    "logoURL": "the-hampton-social-logo.png",
     "name": "The Hampton Social",
     "nearGates": [
       "M7"
@@ -1816,6 +1840,7 @@
     "isQuickBite": false,
     "latitude": 41.9758,
     "longitude": -87.9058,
+    "logoURL": "berghoff-cafe-logo.png",
     "name": "Berghoff Cafe",
     "nearGates": [
       "C26"
@@ -1894,6 +1919,7 @@
     "isQuickBite": true,
     "latitude": 41.9762,
     "longitude": -87.9042,
+    "logoURL": "home-run-inn-pizza-logo.png",
     "name": "Home Run Inn Pizza",
     "nearGates": [
       "E5"
@@ -1972,6 +1998,7 @@
     "isQuickBite": true,
     "latitude": 41.9738,
     "longitude": -87.913,
+    "logoURL": "big-bowl-logo.png",
     "name": "Big Bowl",
     "nearGates": [
       "M11"
@@ -2050,6 +2077,7 @@
     "isQuickBite": false,
     "latitude": 41.9735,
     "longitude": -87.9135,
+    "logoURL": "r-j-grunts-logo.png",
     "name": "R.J. Grunts",
     "nearGates": [
       "M16"
@@ -2128,6 +2156,7 @@
     "isQuickBite": false,
     "latitude": 41.977,
     "longitude": -87.907,
+    "logoURL": "wicker-park-seafood-sushi-logo.png",
     "name": "Wicker Park Seafood & Sushi",
     "nearGates": [
       "C1"
@@ -2284,6 +2313,7 @@
     "isQuickBite": false,
     "latitude": 41.9762,
     "longitude": -87.9042,
+    "logoURL": "stanley-s-blackhawks-kitchen-tap-logo.png",
     "name": "Stanley's Blackhawks Kitchen & Tap",
     "nearGates": [
       "E5"
@@ -2440,6 +2470,7 @@
     "isQuickBite": true,
     "latitude": 41.9715,
     "longitude": -87.9035,
+    "logoURL": "burrito-beach-logo.png",
     "name": "Burrito Beach",
     "nearGates": [
       "K4"
@@ -2518,6 +2549,7 @@
     "isQuickBite": false,
     "latitude": 41.9732,
     "longitude": -87.9052,
+    "logoURL": "chicago-cubs-bar-grill-logo.png",
     "name": "Chicago Cubs Bar & Grill",
     "nearGates": [
       "G1"
@@ -2596,6 +2628,7 @@
     "isQuickBite": false,
     "latitude": 41.9734,
     "longitude": -87.9138,
+    "logoURL": "the-dearborn-logo.png",
     "name": "The Dearborn",
     "nearGates": [
       "M17"
@@ -2674,6 +2707,7 @@
     "isQuickBite": true,
     "latitude": 41.9762,
     "longitude": -87.9062,
+    "logoURL": "billy-goat-tavern-grill-logo.png",
     "name": "Billy Goat Tavern & Grill",
     "nearGates": [
       "C19"
@@ -2752,6 +2786,7 @@
     "isQuickBite": false,
     "latitude": 41.9718,
     "longitude": -87.9038,
+    "logoURL": "goose-island-beer-company-logo.png",
     "name": "Goose Island Beer Company",
     "nearGates": [
       "L10"
@@ -2830,6 +2865,7 @@
     "isQuickBite": false,
     "latitude": 41.9735,
     "longitude": -87.9135,
+    "logoURL": "hub-51-logo.png",
     "name": "Hub 51",
     "nearGates": [
       "M16"
@@ -2908,6 +2944,7 @@
     "isQuickBite": false,
     "latitude": 41.9765,
     "longitude": -87.9048,
+    "logoURL": "summer-house-santa-monica-logo.png",
     "name": "Summer House Santa Monica",
     "nearGates": [
       "E2"
@@ -2986,6 +3023,7 @@
     "isQuickBite": true,
     "latitude": 41.9722,
     "longitude": -87.904,
+    "logoURL": "la-tapenade-mediterranean-cafe-logo.png",
     "name": "La Tapenade Mediterranean Caf\u00e9",
     "nearGates": [
       "H14"
@@ -3065,6 +3103,7 @@
     "isQuickBite": false,
     "latitude": 41.9728,
     "longitude": -87.9155,
+    "logoURL": "bar-siena-logo.png",
     "name": "Bar Siena",
     "nearGates": [
       "M30"
@@ -3148,6 +3187,7 @@
     "walkMinutesFromSecurity": 12,
     "latitude": 39.8585,
     "longitude": -104.677,
+    "logoURL": "williams-and-graham-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -3227,6 +3267,10 @@
     "walkMinutesFromSecurity": 15,
     "latitude": 39.8532,
     "longitude": -104.6692,
+    "logoURL": "bar-dough-logo.png",
+    "photoURLs": [
+      "den-bar-dough-photo.jpg"
+    ],
     "openingHours": [
       {
         "dayIndex": 0,
@@ -3306,6 +3350,7 @@
     "walkMinutesFromSecurity": 18,
     "latitude": 39.861,
     "longitude": -104.671,
+    "logoURL": "breckenridge-brewery-logo.jpg",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -3385,6 +3430,7 @@
     "walkMinutesFromSecurity": 9,
     "latitude": 39.8565,
     "longitude": -104.6705,
+    "logoURL": "root-down-dia-logo.png",
     "isMobileOrder": false,
     "isLocalFavorite": true,
     "isCelebrityChef": false,
@@ -3464,6 +3510,7 @@
     "walkMinutesFromSecurity": 10,
     "latitude": 39.8574,
     "longitude": -104.6784,
+    "logoURL": "maria-empanada-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -3543,6 +3590,7 @@
     "walkMinutesFromSecurity": 12,
     "latitude": 39.8562,
     "longitude": -104.6718,
+    "logoURL": "tocabe-logo.png",
     "isMobileOrder": false,
     "isLocalFavorite": true,
     "isCelebrityChef": false,
@@ -3622,6 +3670,7 @@
     "walkMinutesFromSecurity": 8,
     "latitude": 39.858,
     "longitude": -104.676,
+    "logoURL": "mercantile-dining-and-provision-logo.jpg",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -3702,6 +3751,7 @@
     "walkMinutesFromSecurity": 10,
     "latitude": 39.8572,
     "longitude": -104.6782,
+    "logoURL": "uncle-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -3781,6 +3831,7 @@
     "walkMinutesFromSecurity": 8,
     "latitude": 39.8565,
     "longitude": -104.673,
+    "logoURL": "elways-logo.jpg",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -3860,6 +3911,7 @@
     "walkMinutesFromSecurity": 9,
     "latitude": 39.8568,
     "longitude": -104.6735,
+    "logoURL": "snooze-an-a-m-eatery-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -3939,6 +3991,7 @@
     "walkMinutesFromSecurity": 9,
     "latitude": 39.857,
     "longitude": -104.6738,
+    "logoURL": "osteria-marco-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -4019,6 +4072,7 @@
     "walkMinutesFromSecurity": 14,
     "latitude": 39.8555,
     "longitude": -104.6785,
+    "logoURL": "mizu-sushi-izakaya-logo.jpg",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -4098,6 +4152,7 @@
     "walkMinutesFromSecurity": 15,
     "latitude": 39.853,
     "longitude": -104.669,
+    "logoURL": "mister-oso-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -4178,6 +4233,7 @@
     "walkMinutesFromSecurity": 10,
     "latitude": 39.857,
     "longitude": -104.678,
+    "logoURL": "the-bindery-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -4258,6 +4314,7 @@
     "walkMinutesFromSecurity": 14,
     "latitude": 39.8595,
     "longitude": -104.6755,
+    "logoURL": "denver-central-market-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -4337,6 +4394,7 @@
     "walkMinutesFromSecurity": 12,
     "latitude": 39.856,
     "longitude": -104.6745,
+    "logoURL": "new-belgium-brewing-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -4416,6 +4474,7 @@
     "walkMinutesFromSecurity": 9,
     "latitude": 39.8572,
     "longitude": -104.674,
+    "logoURL": "salt-and-grinder-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -4496,6 +4555,7 @@
     "walkMinutesFromSecurity": 18,
     "latitude": 39.852,
     "longitude": -104.668,
+    "logoURL": "cholon-modern-asian-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -4732,6 +4792,10 @@
     "walkMinutesFromSecurity": 7,
     "latitude": 47.4498,
     "longitude": -122.3075,
+    "logoURL": "beechers-handmade-cheese-logo.png",
+    "photoURLs": [
+      "sea-beechers-photo.jpg"
+    ],
     "isMobileOrder": false,
     "isLocalFavorite": true,
     "isCelebrityChef": false,
@@ -4807,6 +4871,7 @@
     "walkMinutesFromSecurity": 5,
     "latitude": 47.4502,
     "longitude": -122.3088,
+    "logoURL": "saltys-at-the-sea-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -4884,6 +4949,7 @@
     "walkMinutesFromSecurity": 13,
     "latitude": 47.448,
     "longitude": -122.3065,
+    "logoURL": "poke-to-the-max-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -4960,6 +5026,7 @@
     "walkMinutesFromSecurity": 5,
     "latitude": 47.4502,
     "longitude": -122.3088,
+    "logoURL": "taco-street-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -5037,6 +5104,7 @@
     "walkMinutesFromSecurity": 7,
     "latitude": 47.4495,
     "longitude": -122.3095,
+    "logoURL": "floret-by-cafe-flora-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -5114,6 +5182,7 @@
     "walkMinutesFromSecurity": 11,
     "latitude": 47.449,
     "longitude": -122.3075,
+    "logoURL": "skillet-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -5191,6 +5260,7 @@
     "walkMinutesFromSecurity": 10,
     "latitude": 47.449,
     "longitude": -122.3075,
+    "logoURL": "nannys-northwest-bbq-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -5269,6 +5339,7 @@
     "walkMinutesFromSecurity": 12,
     "latitude": 47.449,
     "longitude": -122.3075,
+    "logoURL": "le-grand-comptoir-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -5346,6 +5417,7 @@
     "walkMinutesFromSecurity": 16,
     "latitude": 47.4525,
     "longitude": -122.3105,
+    "logoURL": "bambuza-vietnam-kitchen-bar-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -5421,6 +5493,7 @@
     "walkMinutesFromSecurity": 4,
     "latitude": 47.4502,
     "longitude": -122.3088,
+    "logoURL": "lucky-louie-fish-shack-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -5499,6 +5572,7 @@
     "walkMinutesFromSecurity": 9,
     "latitude": 47.4488,
     "longitude": -122.309,
+    "logoURL": "loulou-market-and-bar-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -5653,6 +5727,7 @@
     "walkMinutesFromSecurity": 11,
     "latitude": 47.449,
     "longitude": -122.3075,
+    "logoURL": "ninth-and-pike-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -5731,6 +5806,7 @@
     "walkMinutesFromSecurity": 12,
     "latitude": 47.449,
     "longitude": -122.3075,
+    "logoURL": "hachi-ko-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -5806,6 +5882,7 @@
     "walkMinutesFromSecurity": 4,
     "latitude": 47.4502,
     "longitude": -122.3088,
+    "logoURL": "pallino-pastaria-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -5883,6 +5960,7 @@
     "walkMinutesFromSecurity": 9,
     "latitude": 47.4495,
     "longitude": -122.3095,
+    "logoURL": "seattle-beer-union-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -5960,6 +6038,7 @@
     "walkMinutesFromSecurity": 10,
     "latitude": 47.4488,
     "longitude": -122.309,
+    "logoURL": "rel-lish-burger-lounge-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -6115,6 +6194,7 @@
     "walkMinutesFromSecurity": 8,
     "latitude": 47.4495,
     "longitude": -122.3095,
+    "logoURL": "capitol-hill-food-hall-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -6192,6 +6272,7 @@
     "walkMinutesFromSecurity": 11,
     "latitude": 47.4488,
     "longitude": -122.309,
+    "logoURL": "mi-casa-cantina-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -6270,6 +6351,10 @@
     "walkMinutesFromSecurity": 10,
     "latitude": 37.6232,
     "longitude": -122.378,
+    "logoURL": "mustards-bar-grill-logo.png",
+    "photoURLs": [
+      "sfo-mustards-bar-grill-photo.jpg"
+    ],
     "openingHours": [
       {
         "dayIndex": 0,
@@ -6504,6 +6589,7 @@
     "walkMinutesFromSecurity": 12,
     "latitude": 37.6178,
     "longitude": -122.3878,
+    "logoURL": "mama-gos-filipino-cuisine-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -6581,6 +6667,7 @@
     "walkMinutesFromSecurity": 9,
     "latitude": 37.6225,
     "longitude": -122.3795,
+    "logoURL": "gotts-roadside-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -6658,6 +6745,7 @@
     "walkMinutesFromSecurity": 12,
     "latitude": 37.6235,
     "longitude": -122.3775,
+    "logoURL": "1300-on-fillmore-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -6735,6 +6823,7 @@
     "walkMinutesFromSecurity": 6,
     "latitude": 37.6195,
     "longitude": -122.3855,
+    "logoURL": "bun-mee-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -6812,6 +6901,7 @@
     "walkMinutesFromSecurity": 8,
     "latitude": 37.62,
     "longitude": -122.3817,
+    "logoURL": "bacon-bacon-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -6889,6 +6979,7 @@
     "walkMinutesFromSecurity": 5,
     "latitude": 37.623,
     "longitude": -122.3785,
+    "logoURL": "boudin-bakery-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -6966,6 +7057,7 @@
     "walkMinutesFromSecurity": 10,
     "latitude": 37.618,
     "longitude": -122.3875,
+    "logoURL": "drakes-flyaway-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -7043,6 +7135,7 @@
     "walkMinutesFromSecurity": 14,
     "latitude": 37.6222,
     "longitude": -122.3818,
+    "logoURL": "andale-mexican-kitchen-bar-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -7197,6 +7290,7 @@
     "walkMinutesFromSecurity": 8,
     "latitude": 37.6203,
     "longitude": -122.3813,
+    "logoURL": "proposition-chicken-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -7429,6 +7523,7 @@
     "walkMinutesFromSecurity": 11,
     "latitude": 37.6219,
     "longitude": -122.3823,
+    "logoURL": "wakaba-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -7506,6 +7601,7 @@
     "walkMinutesFromSecurity": 8,
     "latitude": 37.6202,
     "longitude": -122.3815,
+    "logoURL": "amoura-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -7583,6 +7679,7 @@
     "walkMinutesFromSecurity": 6,
     "latitude": 37.6215,
     "longitude": -122.3805,
+    "logoURL": "union-street-gastropub-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -7738,6 +7835,7 @@
     "walkMinutesFromSecurity": 12,
     "latitude": 37.6218,
     "longitude": -122.3825,
+    "logoURL": "cat-coras-kitchen-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -7818,6 +7916,10 @@
     "walkMinutesFromSecurity": 6,
     "latitude": 40.6415,
     "longitude": -73.779,
+    "logoURL": "uptown-brasserie-logo.jpg",
+    "photoURLs": [
+      "jfk-uptown-brasserie-photo.jpg"
+    ],
     "isMobileOrder": false,
     "isLocalFavorite": false,
     "isCelebrityChef": true,
@@ -7898,6 +8000,7 @@
     "walkMinutesFromSecurity": 6,
     "latitude": 40.6413,
     "longitude": -73.7768,
+    "logoURL": "fieldtrip-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -7978,6 +8081,7 @@
     "walkMinutesFromSecurity": 5,
     "latitude": 40.6405,
     "longitude": -73.7755,
+    "logoURL": "peach-palace-by-momofuku-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -8058,6 +8162,7 @@
     "walkMinutesFromSecurity": 11,
     "latitude": 40.6416,
     "longitude": -73.7735,
+    "logoURL": "alidoro-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -8137,6 +8242,7 @@
     "walkMinutesFromSecurity": 4,
     "latitude": 40.642,
     "longitude": -73.7795,
+    "logoURL": "shake-shack-logo.png",
     "isMobileOrder": true,
     "isLocalFavorite": true,
     "isCelebrityChef": false,
@@ -8216,6 +8322,7 @@
     "walkMinutesFromSecurity": 8,
     "latitude": 40.6415,
     "longitude": -73.7765,
+    "logoURL": "eataly-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -8295,6 +8402,7 @@
     "walkMinutesFromSecurity": 6,
     "latitude": 40.6414,
     "longitude": -73.7766,
+    "logoURL": "bessou-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -8375,6 +8483,7 @@
     "walkMinutesFromSecurity": 10,
     "latitude": 40.6458,
     "longitude": -73.7738,
+    "logoURL": "nom-wah-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -8454,6 +8563,7 @@
     "walkMinutesFromSecurity": 8,
     "latitude": 40.641,
     "longitude": -73.774,
+    "logoURL": "neirs-tavern-logo.jpg",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -8533,6 +8643,7 @@
     "walkMinutesFromSecurity": 9,
     "latitude": 40.6418,
     "longitude": -73.7758,
+    "logoURL": "hunt-fish-club-logo.jpg",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -8612,6 +8723,7 @@
     "walkMinutesFromSecurity": 7,
     "latitude": 40.645,
     "longitude": -73.7745,
+    "logoURL": "jacobs-pickles-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -8691,6 +8803,7 @@
     "walkMinutesFromSecurity": 10,
     "latitude": 40.6457,
     "longitude": -73.7739,
+    "logoURL": "the-halal-guys-logo.jpg",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -8770,6 +8883,7 @@
     "walkMinutesFromSecurity": 4,
     "latitude": 40.6402,
     "longitude": -73.775,
+    "logoURL": "bowery-meat-company-logo.jpg",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -8849,6 +8963,7 @@
     "walkMinutesFromSecurity": 4,
     "latitude": 40.6438,
     "longitude": -73.7798,
+    "logoURL": "le-grand-comptoir-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -8928,6 +9043,7 @@
     "walkMinutesFromSecurity": 6,
     "latitude": 40.6412,
     "longitude": -73.777,
+    "logoURL": "the-palm-bar-grille-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -9007,6 +9123,7 @@
     "walkMinutesFromSecurity": 5,
     "latitude": 40.6452,
     "longitude": -73.7742,
+    "logoURL": "leons-bagels-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -9165,6 +9282,7 @@
     "walkMinutesFromSecurity": 5,
     "latitude": 40.6439,
     "longitude": -73.7795,
+    "logoURL": "brindle-room-logo.jpg",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -9398,6 +9516,10 @@
     "isQuickBite": true,
     "latitude": 33.9388,
     "longitude": -118.4032,
+    "logoURL": "randys-donuts-logo.png",
+    "photoURLs": [
+      "lax-randys-donuts-hilltop-coffee-photo.jpg"
+    ],
     "name": "Randy's Donuts and Hilltop Coffee + Kitchen",
     "nearGates": [
       "74",
@@ -9478,6 +9600,7 @@
     "isQuickBite": true,
     "latitude": 33.9448,
     "longitude": -118.4098,
+    "logoURL": "kogi-bbq-logo.jpg",
     "name": "Kogi BBQ",
     "nearGates": [
       "11",
@@ -9559,6 +9682,7 @@
     "isQuickBite": false,
     "latitude": 33.9435,
     "longitude": -118.407,
+    "logoURL": "native-by-nyesha-logo.jpg",
     "name": "Native by Nyesha",
     "nearGates": [
       "32",
@@ -9638,6 +9762,7 @@
     "isQuickBite": true,
     "latitude": 33.9412,
     "longitude": -118.4088,
+    "logoURL": "beechers-handmade-cheese-logo.png",
     "name": "Beecher's Handmade Cheese",
     "nearGates": [
       "148",
@@ -9717,6 +9842,7 @@
     "isQuickBite": true,
     "latitude": 33.9452,
     "longitude": -118.4102,
+    "logoURL": "marathon-burger-logo.png",
     "name": "Marathon Burger",
     "nearGates": [
       "13",
@@ -9797,6 +9923,7 @@
     "isQuickBite": true,
     "latitude": 33.9437,
     "longitude": -118.4072,
+    "logoURL": "homeboy-cafe-logo.png",
     "name": "Homeboy Caf\u00e9",
     "nearGates": [
       "30",
@@ -9877,6 +10004,7 @@
     "isQuickBite": true,
     "latitude": 33.9418,
     "longitude": -118.408,
+    "logoURL": "ink-sack-logo.jpg",
     "name": "ink.sack",
     "nearGates": [
       "135",
@@ -9956,6 +10084,7 @@
     "isQuickBite": false,
     "latitude": 33.9403,
     "longitude": -118.4062,
+    "logoURL": "crowns-lax-logo.png",
     "name": "Crowns LAX",
     "nearGates": [
       "46",
@@ -10035,6 +10164,7 @@
     "isQuickBite": false,
     "latitude": 33.939,
     "longitude": -118.4035,
+    "logoURL": "b-grill-by-boa-steakhouse-logo.png",
     "name": "B Grill by BOA Steakhouse",
     "nearGates": [
       "73",
@@ -10114,6 +10244,7 @@
     "isQuickBite": true,
     "latitude": 33.9438,
     "longitude": -118.4082,
+    "logoURL": "slapfish-logo.png",
     "name": "Slapfish",
     "nearGates": [
       "22",
@@ -10272,6 +10403,7 @@
     "isQuickBite": true,
     "latitude": 33.9414,
     "longitude": -118.4082,
+    "logoURL": "800-degrees-pizza-logo.png",
     "name": "800 Degrees Pizza",
     "nearGates": [
       "130",
@@ -10430,6 +10562,7 @@
     "isQuickBite": true,
     "latitude": 33.9392,
     "longitude": -118.4038,
+    "logoURL": "loteria-grill-logo.jpg",
     "name": "Loteria Grill",
     "nearGates": [
       "71",
@@ -10509,6 +10642,7 @@
     "isQuickBite": false,
     "latitude": 33.944,
     "longitude": -118.4085,
+    "logoURL": "barneys-beanery-logo.png",
     "name": "Barney's Beanery",
     "nearGates": [
       "21",
@@ -10588,6 +10722,7 @@
     "isQuickBite": false,
     "latitude": 33.9416,
     "longitude": -118.4078,
+    "logoURL": "chaya-sushi-logo.png",
     "name": "Chaya Sushi",
     "nearGates": [
       "130",
@@ -10668,6 +10803,7 @@
     "isQuickBite": false,
     "latitude": 33.9395,
     "longitude": -118.4055,
+    "logoURL": "the-kitchen-by-wolfgang-puck-logo.jpg",
     "name": "The Kitchen by Wolfgang Puck",
     "nearGates": [
       "60",
@@ -10747,6 +10883,7 @@
     "isQuickBite": false,
     "latitude": 33.945,
     "longitude": -118.41,
+    "logoURL": "urth-caffe-bar-logo.png",
     "name": "Urth Caff\u00e9 & Bar",
     "nearGates": [
       "9",
@@ -10827,6 +10964,7 @@
     "isQuickBite": false,
     "latitude": 33.9405,
     "longitude": -118.4065,
+    "logoURL": "sammys-woodfired-pizza-logo.png",
     "name": "Sammy's Woodfired Pizza",
     "nearGates": [
       "43",
@@ -10907,6 +11045,7 @@
     "isQuickBite": false,
     "latitude": 33.9415,
     "longitude": -118.4085,
+    "logoURL": "border-grill-logo.png",
     "name": "Border Grill",
     "nearGates": [
       "130",
@@ -10990,6 +11129,10 @@
     "walkMinutesFromSecurity": 3,
     "latitude": 25.7955,
     "longitude": -80.2805,
+    "logoURL": "chef-creole-logo.png",
+    "photoURLs": [
+      "mia-chef-creole-photo.jpg"
+    ],
     "openingHours": [
       {
         "dayIndex": 0,
@@ -11069,6 +11212,7 @@
     "walkMinutesFromSecurity": 5,
     "latitude": 25.7961,
     "longitude": -80.2882,
+    "logoURL": "cafe-versailles-logo.png",
     "isMobileOrder": false,
     "isLocalFavorite": true,
     "isCelebrityChef": false,
@@ -11146,6 +11290,7 @@
     "walkMinutesFromSecurity": 8,
     "latitude": 25.7972,
     "longitude": -80.2895,
+    "logoURL": "ku-va-restaurant-bar-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -11223,6 +11368,7 @@
     "walkMinutesFromSecurity": 9,
     "latitude": 25.7975,
     "longitude": -80.2905,
+    "logoURL": "corona-beach-house-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -11300,6 +11446,7 @@
     "walkMinutesFromSecurity": 14,
     "latitude": 25.7985,
     "longitude": -80.293,
+    "logoURL": "la-carreta-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -11377,6 +11524,7 @@
     "walkMinutesFromSecurity": 11,
     "latitude": 25.7978,
     "longitude": -80.2915,
+    "logoURL": "half-moon-empanadas-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -11454,6 +11602,7 @@
     "walkMinutesFromSecurity": 6,
     "latitude": 25.7958,
     "longitude": -80.2815,
+    "logoURL": "jackson-soul-food-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -11531,6 +11680,7 @@
     "walkMinutesFromSecurity": 11,
     "latitude": 25.7977,
     "longitude": -80.2912,
+    "logoURL": "estefan-kitchen-express-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -11608,6 +11758,7 @@
     "walkMinutesFromSecurity": 7,
     "latitude": 25.7956,
     "longitude": -80.282,
+    "logoURL": "sergio-s-cuban-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -11685,6 +11836,7 @@
     "walkMinutesFromSecurity": 4,
     "latitude": 25.7952,
     "longitude": -80.28,
+    "logoURL": "air-margaritaville-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -11837,6 +11989,7 @@
     "walkMinutesFromSecurity": 8,
     "latitude": 25.792,
     "longitude": -80.2785,
+    "logoURL": "sergio-s-go-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -11991,6 +12144,7 @@
     "walkMinutesFromSecurity": 11,
     "latitude": 25.7978,
     "longitude": -80.2916,
+    "logoURL": "chefs-of-the-caribbean-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -12068,6 +12222,7 @@
     "walkMinutesFromSecurity": 11,
     "latitude": 25.7918,
     "longitude": -80.2778,
+    "logoURL": "island-chicken-grill-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -12143,6 +12298,7 @@
     "walkMinutesFromSecurity": 9,
     "latitude": 25.7922,
     "longitude": -80.278,
+    "logoURL": "gilbert-s-food-bar-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -12220,6 +12376,7 @@
     "walkMinutesFromSecurity": 11,
     "latitude": 25.7977,
     "longitude": -80.2913,
+    "logoURL": "305-pizza-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -12297,6 +12454,7 @@
     "walkMinutesFromSecurity": 7,
     "latitude": 25.797,
     "longitude": -80.289,
+    "logoURL": "shula-s-bar-grill-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -12375,6 +12533,7 @@
     "walkMinutesFromSecurity": 18,
     "latitude": 25.799,
     "longitude": -80.295,
+    "logoURL": "islander-bar-grill-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -12532,6 +12691,10 @@
     "walkMinutesFromSecurity": 4,
     "latitude": 42.3666,
     "longitude": -71.0146,
+    "logoURL": "davios-northern-italian-steakhouse-logo.jpg",
+    "photoURLs": [
+      "bos-davios-northern-italian-steakhouse-photo.jpg"
+    ],
     "openingHours": [
       {
         "dayIndex": 0,
@@ -12610,6 +12773,7 @@
     "walkMinutesFromSecurity": 6,
     "latitude": 42.3664,
     "longitude": -71.0144,
+    "logoURL": "mike-and-pattys-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -12688,6 +12852,7 @@
     "walkMinutesFromSecurity": 6,
     "latitude": 42.3685,
     "longitude": -71.012,
+    "logoURL": "george-howell-coffee-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -12767,6 +12932,7 @@
     "walkMinutesFromSecurity": 6,
     "latitude": 42.3659,
     "longitude": -71.0101,
+    "logoURL": "legal-sea-foods-logo.png",
     "isMobileOrder": false,
     "isLocalFavorite": true,
     "isCelebrityChef": false,
@@ -12845,6 +13011,7 @@
     "walkMinutesFromSecurity": 8,
     "latitude": 42.3639,
     "longitude": -71.011,
+    "logoURL": "lucca-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -12923,6 +13090,7 @@
     "walkMinutesFromSecurity": 5,
     "latitude": 42.3662,
     "longitude": -71.0141,
+    "logoURL": "mikes-pastry-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -13002,6 +13170,7 @@
     "walkMinutesFromSecurity": 9,
     "latitude": 42.3686,
     "longitude": -71.0121,
+    "logoURL": "boston-harbor-distillery-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -13080,6 +13249,7 @@
     "walkMinutesFromSecurity": 9,
     "latitude": 42.3622,
     "longitude": -71.0176,
+    "logoURL": "harpoon-tap-room-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -13159,6 +13329,7 @@
     "walkMinutesFromSecurity": 5,
     "latitude": 42.3638,
     "longitude": -71.0108,
+    "logoURL": "kellys-roast-beef-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -13238,6 +13409,7 @@
     "walkMinutesFromSecurity": 8,
     "latitude": 42.3642,
     "longitude": -71.0114,
+    "logoURL": "stephanies-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -13317,6 +13489,7 @@
     "walkMinutesFromSecurity": 7,
     "latitude": 42.3668,
     "longitude": -71.0149,
+    "logoURL": "boston-public-market-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -13395,6 +13568,7 @@
     "walkMinutesFromSecurity": 7,
     "latitude": 42.3624,
     "longitude": -71.0173,
+    "logoURL": "fox-and-flight-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -13473,6 +13647,7 @@
     "walkMinutesFromSecurity": 6,
     "latitude": 42.3641,
     "longitude": -71.0112,
+    "logoURL": "sam-adams-brewhouse-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -13707,6 +13882,7 @@
     "walkMinutesFromSecurity": 10,
     "latitude": 42.3644,
     "longitude": -71.0116,
+    "logoURL": "cisco-brew-pub-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -13863,6 +14039,7 @@
     "walkMinutesFromSecurity": 7,
     "latitude": 42.3684,
     "longitude": -71.0119,
+    "logoURL": "wow-bao-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -14019,6 +14196,7 @@
     "walkMinutesFromSecurity": 6,
     "latitude": 42.3626,
     "longitude": -71.0171,
+    "logoURL": "alta-strada-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -14094,6 +14272,10 @@
     "isQuickBite": false,
     "latitude": 32.9045,
     "longitude": -97.042,
+    "logoURL": "pappadeaux-seafood-kitchen-logo.png",
+    "photoURLs": [
+      "dfw-pappadeaux-a-photo.jpg"
+    ],
     "name": "Pappadeaux Seafood Kitchen",
     "nearGates": [
       "A25"
@@ -14172,6 +14354,7 @@
     "isQuickBite": false,
     "latitude": 32.8932,
     "longitude": -97.0405,
+    "logoURL": "tx-mx-logo.png",
     "name": "TX/MX",
     "nearGates": [
       "D31"
@@ -14255,6 +14438,7 @@
     "walkMinutesFromSecurity": 7,
     "latitude": 32.9001,
     "longitude": -97.0415,
+    "logoURL": "the-salt-lick-bbq-logo.png",
     "isMobileOrder": false,
     "isLocalFavorite": true,
     "isCelebrityChef": false,
@@ -14329,6 +14513,7 @@
     "isQuickBite": false,
     "latitude": 32.899,
     "longitude": -97.0365,
+    "logoURL": "pappadeaux-seafood-kitchen-logo.png",
     "name": "Pappadeaux Seafood Kitchen",
     "nearGates": [
       "C14"
@@ -14407,6 +14592,7 @@
     "isQuickBite": false,
     "latitude": 32.9048,
     "longitude": -97.0415,
+    "logoURL": "pappasitos-cantina-logo.png",
     "name": "Pappasito's Cantina",
     "nearGates": [
       "A28"
@@ -14485,6 +14671,7 @@
     "isQuickBite": true,
     "latitude": 32.9055,
     "longitude": -97.038,
+    "logoURL": "portillos-logo.png",
     "name": "Portillo's",
     "nearGates": [
       "B19"
@@ -14563,6 +14750,7 @@
     "isQuickBite": false,
     "latitude": 32.8935,
     "longitude": -97.0415,
+    "logoURL": "cru-food-wine-bar-logo.png",
     "name": "CR\u00da Food & Wine Bar",
     "nearGates": [
       "D27"
@@ -14642,6 +14830,7 @@
     "isQuickBite": false,
     "latitude": 32.9051,
     "longitude": -97.041,
+    "logoURL": "lorena-garcia-tapas-y-cocina-logo.png",
     "name": "Lorena Garcia Tapas y Cocina",
     "nearGates": [
       "A33"
@@ -14720,6 +14909,7 @@
     "isQuickBite": false,
     "latitude": 32.8988,
     "longitude": -97.036,
+    "logoURL": "deep-ellum-bar-kitchen-logo.png",
     "name": "Deep Ellum Bar & Kitchen",
     "nearGates": [
       "C32",
@@ -14800,6 +14990,7 @@
     "isQuickBite": false,
     "latitude": 32.893,
     "longitude": -97.042,
+    "logoURL": "the-italian-kitchen-by-wolfgang-puck-logo.jpg",
     "name": "The Italian Kitchen by Wolfgang Puck",
     "nearGates": [
       "D34"
@@ -14879,6 +15070,7 @@
     "isQuickBite": true,
     "latitude": 32.8945,
     "longitude": -97.034,
+    "logoURL": "love-shack-logo.png",
     "name": "Love Shack",
     "nearGates": [
       "E12"
@@ -14957,6 +15149,7 @@
     "isQuickBite": false,
     "latitude": 32.895,
     "longitude": -97.0335,
+    "logoURL": "drew-pearsons-sports-88-logo.jpg",
     "name": "Drew Pearson's Sports 88",
     "nearGates": [
       "E5"
@@ -15035,6 +15228,7 @@
     "isQuickBite": false,
     "latitude": 32.8985,
     "longitude": -97.0355,
+    "logoURL": "nowitzki-logo.jpg",
     "name": "Nowitzki",
     "nearGates": [
       "C37"
@@ -15113,6 +15307,7 @@
     "isQuickBite": false,
     "latitude": 32.8995,
     "longitude": -97.037,
+    "logoURL": "maggianos-little-italy-logo.png",
     "name": "Maggiano's Little Italy",
     "nearGates": [
       "C17"
@@ -15191,6 +15386,7 @@
     "isQuickBite": false,
     "latitude": 32.894,
     "longitude": -97.0418,
+    "logoURL": "flying-saucer-draught-emporium-logo.png",
     "name": "Flying Saucer Draught Emporium",
     "nearGates": [
       "D20"
@@ -15269,6 +15465,7 @@
     "isQuickBite": true,
     "latitude": 32.8948,
     "longitude": -97.0345,
+    "logoURL": "sonny-bryans-smokehouse-logo.png",
     "name": "Sonny Bryan's Smokehouse",
     "nearGates": [
       "E13"
@@ -15347,6 +15544,7 @@
     "isQuickBite": false,
     "latitude": 32.9058,
     "longitude": -97.039,
+    "logoURL": "cantina-laredo-logo.jpg",
     "name": "Cantina Laredo",
     "nearGates": [
       "B29"
@@ -15425,6 +15623,7 @@
     "isQuickBite": false,
     "latitude": 32.8938,
     "longitude": -97.041,
+    "logoURL": "brewed-logo.png",
     "name": "Brewed",
     "nearGates": [
       "D25"
@@ -15503,6 +15702,7 @@
     "isQuickBite": false,
     "latitude": 32.906,
     "longitude": -97.0385,
+    "logoURL": "cousins-bar-b-q-logo.png",
     "name": "Cousin's Bar-B-Q",
     "nearGates": [
       "B43",
@@ -15664,6 +15864,10 @@
     "walkMinutesFromSecurity": 6,
     "latitude": 34.0604,
     "longitude": -117.5898,
+    "logoURL": "aspire-lounge-logo.png",
+    "photoURLs": [
+      "ont-aspire-lounge-terminal-4-photo.jpg"
+    ],
     "openingHours": [
       {
         "dayIndex": 0,
@@ -15741,6 +15945,7 @@
     "walkMinutesFromSecurity": 6,
     "latitude": 34.0603,
     "longitude": -117.5972,
+    "logoURL": "topgolf-swing-suite-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -15818,6 +16023,7 @@
     "walkMinutesFromSecurity": 5,
     "latitude": 34.0603,
     "longitude": -117.5973,
+    "logoURL": "brewery-x-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -15895,6 +16101,7 @@
     "walkMinutesFromSecurity": 5,
     "latitude": 34.0604,
     "longitude": -117.5898,
+    "logoURL": "brewery-x-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -15972,6 +16179,7 @@
     "walkMinutesFromSecurity": 6,
     "latitude": 34.0603,
     "longitude": -117.5973,
+    "logoURL": "aspire-lounge-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -16049,6 +16257,7 @@
     "walkMinutesFromSecurity": 4,
     "latitude": 34.0602,
     "longitude": -117.5975,
+    "logoURL": "chick-fil-a-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -16203,6 +16412,7 @@
     "walkMinutesFromSecurity": 4,
     "latitude": 34.0604,
     "longitude": -117.5899,
+    "logoURL": "chick-fil-a-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -16357,6 +16567,7 @@
     "walkMinutesFromSecurity": 3,
     "latitude": 34.06,
     "longitude": -117.5977,
+    "logoURL": "tap-and-pour-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -16435,6 +16646,7 @@
     "walkMinutesFromSecurity": 5,
     "latitude": 34.0605,
     "longitude": -117.5896,
+    "logoURL": "einstein-bros-bagels-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -16512,6 +16724,7 @@
     "walkMinutesFromSecurity": 5,
     "latitude": 34.0604,
     "longitude": -117.5898,
+    "logoURL": "subway-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -16589,6 +16802,7 @@
     "walkMinutesFromSecurity": 5,
     "latitude": 34.0603,
     "longitude": -117.5972,
+    "logoURL": "dunkin-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -16666,6 +16880,7 @@
     "walkMinutesFromSecurity": 5,
     "latitude": 34.0605,
     "longitude": -117.5897,
+    "logoURL": "dunkin-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -16743,6 +16958,7 @@
     "walkMinutesFromSecurity": 4,
     "latitude": 34.0604,
     "longitude": -117.5899,
+    "logoURL": "mi-casa-cantina-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -16820,6 +17036,7 @@
     "walkMinutesFromSecurity": 4,
     "latitude": 34.0604,
     "longitude": -117.5899,
+    "logoURL": "urban-crave-logo.png",
     "openingHours": [
       {
         "dayIndex": 0,
@@ -16893,6 +17110,10 @@
     "isQuickBite": true,
     "latitude": 45.5911,
     "longitude": -122.5958,
+    "logoURL": "blue-star-donuts-logo.png",
+    "photoURLs": [
+      "pdx-blue-star-donuts-photo.jpg"
+    ],
     "name": "Blue Star Donuts",
     "nearGates": [
       "D3",
@@ -16971,6 +17192,7 @@
     "isQuickBite": false,
     "latitude": 45.5875,
     "longitude": -122.599,
+    "logoURL": "screen-door-logo.png",
     "name": "Screen Door",
     "nearGates": [
       "B5"
@@ -17125,6 +17347,7 @@
     "isQuickBite": true,
     "latitude": 45.5927,
     "longitude": -122.5923,
+    "logoURL": "tillamook-market-logo.png",
     "name": "Tillamook Market",
     "nearGates": [
       "E7"
@@ -17202,6 +17425,7 @@
     "isQuickBite": false,
     "latitude": 45.591,
     "longitude": -122.596,
+    "logoURL": "grassa-logo.png",
     "name": "Grassa",
     "nearGates": [
       "D3",
@@ -17280,6 +17504,7 @@
     "isQuickBite": true,
     "latitude": 45.5884,
     "longitude": -122.5962,
+    "logoURL": "stumptown-coffee-logo.png",
     "name": "Stumptown Coffee",
     "nearGates": [
       "C5",
@@ -17358,6 +17583,7 @@
     "isQuickBite": false,
     "latitude": 45.5898,
     "longitude": -122.5951,
+    "logoURL": "loyal-legion-logo.png",
     "name": "Loyal Legion",
     "nearGates": [],
     "openingHours": [
@@ -17433,6 +17659,7 @@
     "isQuickBite": true,
     "latitude": 45.5876,
     "longitude": -122.5985,
+    "logoURL": "good-coffee-logo.png",
     "name": "Good Coffee",
     "nearGates": [
       "B3",
@@ -17511,6 +17738,7 @@
     "isQuickBite": true,
     "latitude": 45.5871,
     "longitude": -122.5928,
+    "logoURL": "cafe-yumm-logo.png",
     "name": "Caf\u00e9 Yumm!",
     "nearGates": [
       "C7",
@@ -17589,6 +17817,7 @@
     "isQuickBite": false,
     "latitude": 45.5922,
     "longitude": -122.5986,
+    "logoURL": "deschutes-brewery-logo.png",
     "name": "Deschutes Brewery",
     "nearGates": [
       "D5",
@@ -17667,6 +17896,7 @@
     "isQuickBite": false,
     "latitude": 45.5925,
     "longitude": -122.593,
+    "logoURL": "hopworks-logo.png",
     "name": "Hopworks",
     "nearGates": [
       "E3"
@@ -17744,6 +17974,7 @@
     "isQuickBite": false,
     "latitude": 45.5885,
     "longitude": -122.596,
+    "logoURL": "oven-and-shaker-logo.png",
     "name": "Oven and Shaker",
     "nearGates": [
       "C5",
@@ -17822,6 +18053,7 @@
     "isQuickBite": false,
     "latitude": 45.5874,
     "longitude": -122.5988,
+    "logoURL": "straightaway-logo.png",
     "name": "Straightaway",
     "nearGates": [
       "B5",
@@ -17900,6 +18132,7 @@
     "isQuickBite": true,
     "latitude": 45.587,
     "longitude": -122.593,
+    "logoURL": "bambuza-vietnam-kitchen-logo.png",
     "name": "Bambuza Vietnam Kitchen",
     "nearGates": [
       "C7",
@@ -17978,6 +18211,7 @@
     "isQuickBite": true,
     "latitude": 45.5872,
     "longitude": -122.5932,
+    "logoURL": "mos-seafood-chowder-logo.png",
     "name": "Mo's Seafood & Chowder",
     "nearGates": [
       "C7",
@@ -18056,6 +18290,7 @@
     "isQuickBite": true,
     "latitude": 45.5921,
     "longitude": -122.5988,
+    "logoURL": "cha-cha-cha-mexican-restaurant-logo.png",
     "name": "Cha! Cha! Cha! Mexican Restaurant",
     "nearGates": [
       "D5",
@@ -18134,6 +18369,7 @@
     "isQuickBite": true,
     "latitude": 45.5926,
     "longitude": -122.5925,
+    "logoURL": "evergreens-logo.png",
     "name": "Evergreens",
     "nearGates": [
       "E7"
@@ -18211,6 +18447,7 @@
     "isQuickBite": false,
     "latitude": 45.5869,
     "longitude": -122.5925,
+    "logoURL": "henrys-tavern-logo.png",
     "name": "Henry's Tavern",
     "nearGates": [
       "C11"
@@ -18288,6 +18525,7 @@
     "isQuickBite": true,
     "latitude": 45.592,
     "longitude": -122.599,
+    "logoURL": "burgerville-logo.png",
     "name": "Burgerville",
     "nearGates": [
       "D5",
@@ -18366,6 +18604,7 @@
     "isQuickBite": false,
     "latitude": 45.5886,
     "longitude": -122.5958,
+    "logoURL": "capers-bistro-logo.png",
     "name": "Capers Bistro",
     "nearGates": [
       "C5",
