@@ -19,6 +19,7 @@ final class Restaurant {
     var walkMinutesFromSecurity: Int?
     var latitude: Double
     var longitude: Double
+    var logoURL: String?
     var photoURLs: [String]
     var openingHours: [DayHours]
     var isMobileOrder: Bool
@@ -44,6 +45,7 @@ final class Restaurant {
         walkMinutesFromSecurity: Int? = nil,
         latitude: Double,
         longitude: Double,
+        logoURL: String? = nil,
         photoURLs: [String] = [],
         openingHours: [DayHours] = [],
         isMobileOrder: Bool = false,
@@ -68,6 +70,7 @@ final class Restaurant {
         self.walkMinutesFromSecurity = walkMinutesFromSecurity
         self.latitude = latitude
         self.longitude = longitude
+        self.logoURL = logoURL
         self.photoURLs = photoURLs
         self.openingHours = openingHours
         self.isMobileOrder = isMobileOrder

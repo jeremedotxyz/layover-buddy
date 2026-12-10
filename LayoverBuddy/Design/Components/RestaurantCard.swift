@@ -5,8 +5,9 @@ struct RestaurantCard: View {
 
     var body: some View {
         HStack(alignment: .top, spacing: Spacing.md) {
-            // Cuisine thumbnail — no missing asset issues
-            CuisineThumbnail(cuisine: restaurant.cuisine, size: 84)
+            // Restaurant logo thumbnail — falls back to the cuisine tile
+            // when no logo is bundled for this spot.
+            RestaurantLogoThumbnail(restaurant: restaurant, size: 84)
 
             VStack(alignment: .leading, spacing: Spacing.xs) {
                 // Name + price

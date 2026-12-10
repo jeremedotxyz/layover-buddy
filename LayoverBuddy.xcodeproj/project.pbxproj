@@ -32,6 +32,8 @@
 		A1000017 /* HotelListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000017 /* HotelListView.swift */; };
 		A1000018 /* HotelDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000018 /* HotelDetailView.swift */; };
 		A1000019 /* HotelMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000019 /* HotelMapView.swift */; };
+		A100001A /* RestaurantImages in Resources */ = {isa = PBXBuildFile; fileRef = B100001A /* RestaurantImages */; };
+		A100001B /* RestaurantImageViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100001B /* RestaurantImageViews.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -60,6 +62,8 @@
 		B1000017 /* HotelListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotelListView.swift; sourceTree = "<group>"; };
 		B1000018 /* HotelDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotelDetailView.swift; sourceTree = "<group>"; };
 		B1000019 /* HotelMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotelMapView.swift; sourceTree = "<group>"; };
+		B100001A /* RestaurantImages */ = {isa = PBXFileReference; lastKnownFileType = folder; path = RestaurantImages; sourceTree = "<group>"; };
+		B100001B /* RestaurantImageViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RestaurantImageViews.swift; sourceTree = "<group>"; };
 		C1000001 /* LayoverBuddy.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LayoverBuddy.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
@@ -227,6 +231,7 @@
 			children = (
 				B1000006 /* RestaurantCard.swift */,
 				B1000012 /* CuisineHeroTile.swift */,
+				B100001B /* RestaurantImageViews.swift */,
 			);
 			path = Components;
 			sourceTree = "<group>";
@@ -246,6 +251,7 @@
 			children = (
 				B1000010 /* seed_restaurants.json */,
 				B1000011 /* Assets.xcassets */,
+				B100001A /* RestaurantImages */,
 			);
 			path = Resources;
 			sourceTree = "<group>";
@@ -310,6 +316,7 @@
 			files = (
 				A1000010 /* seed_restaurants.json in Resources */,
 				A1000011 /* Assets.xcassets in Resources */,
+				A100001A /* RestaurantImages in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -343,6 +350,7 @@
 				A1000017 /* HotelListView.swift in Sources */,
 				A1000018 /* HotelDetailView.swift in Sources */,
 				A1000019 /* HotelMapView.swift in Sources */,
+				A100001B /* RestaurantImageViews.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
