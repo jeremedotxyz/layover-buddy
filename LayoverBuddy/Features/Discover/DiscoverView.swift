@@ -81,7 +81,7 @@ struct DiscoverView: View {
             }
             .toolbar {
                 ToolbarItem(placement: .principal) {
-                    Text("layover buddy")
+                    Text("Layover Buddy")
                         .font(.teTitle2)
                         .foregroundStyle(Color.tePrimary)
                 }
