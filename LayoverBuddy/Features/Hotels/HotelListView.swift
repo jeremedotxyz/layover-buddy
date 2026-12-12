@@ -31,7 +31,7 @@ struct HotelListView: View {
 
             case .empty:
                 ContentUnavailableView(
-                    "no hotels within 5 miles",
+                    "no hotels within \(Int(HotelSearchService.searchRadiusMiles)) miles",
                     systemImage: "bed.double",
                     description: Text("nothing came back for \(airport.code). try another airport — some of them are just far from everything.")
                 )

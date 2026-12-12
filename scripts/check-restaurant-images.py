@@ -18,14 +18,23 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SEED = os.path.join(ROOT, "LayoverBuddy", "Resources", "seed_restaurants.json")
 IMG_DIR = os.path.join(ROOT, "LayoverBuddy", "Resources", "RestaurantImages")
 
-# The 12 featured (Editor's Pick) restaurants: top-rated per airport.
-FEATURED_IDS = {
-    "atl-one-flew-south", "bos-davios-northern-italian-steakhouse",
-    "den-bar-dough", "dfw-pappadeaux-a", "jfk-uptown-brasserie",
-    "lax-randys-donuts-hilltop-coffee", "mia-chef-creole",
-    "ont-aspire-lounge-terminal-4", "ord-tortas-frontera",
-    "pdx-blue-star-donuts", "sea-beechers", "sfo-mustards-bar-grill",
-}
+def featured_restaurants(restaurants):
+    """Editor's pick for each airport.
+
+    Highest rating wins. Ties keep seed order, matching DiscoverView's
+    stable `sorted { $0.rating > $1.rating }`.
+    """
+    by_airport = {}
+    for restaurant in restaurants:
+        by_airport.setdefault(restaurant["airportCode"], []).append(restaurant)
+    picks = []
+    for code in sorted(by_airport):
+        ordered = sorted(
+            enumerate(by_airport[code]),
+            key=lambda item: (-item[1]["rating"], item[0]),
+        )
+        picks.append(ordered[0][1])
+    return picks
 
 
 def image_info(path):
@@ -61,6 +70,7 @@ def main():
     logos_found = logos_missing = 0
     photos_found = photos_missing = 0
     featured_ok, featured_bad = [], []
+    featured = {r["id"] for r in featured_restaurants(restaurants)}
     referenced = set()
 
     for r in restaurants:
@@ -93,7 +103,7 @@ def main():
                 photos_missing += 1
             else:
                 photos_found += 1
-        if rid in FEATURED_IDS:
+        if rid in featured:
             (featured_ok if photos else featured_bad).append(f"{name} ({rid})")
 
     # Orphan files: bundled but referenced by nothing (images only — sources.md
@@ -107,7 +117,7 @@ def main():
     print(f"restaurants: {total}")
     print(f"logos: {logos_found} found / {logos_missing} missing")
     print(f"photos: {photos_found} found / {photos_missing} missing")
-    print(f"featured: {len(featured_ok)}/12 have a photo")
+    print(f"featured: {len(featured_ok)}/{len(featured)} have a photo")
     for f in featured_bad:
         print(f"  FEATURED WITHOUT PHOTO: {f}")
     for e in errors:

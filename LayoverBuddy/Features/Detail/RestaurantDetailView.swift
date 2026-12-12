@@ -10,27 +10,22 @@ struct RestaurantDetailView: View {
         NavigationStack {
             ScrollView {
                 VStack(alignment: .leading, spacing: 0) {
-                    // Hero
                     heroSection
 
-                    // Core info
                     infoSection
                         .padding(.horizontal, Spacing.base)
                         .padding(.top, Spacing.xl)
 
-                    // Editorial note
                     if let note = restaurant.editorialNote {
                         editorialSection(note)
                             .padding(.horizontal, Spacing.base)
                             .padding(.top, Spacing.xl)
                     }
 
-                    // Tags
                     tagSection
                         .padding(.horizontal, Spacing.base)
                         .padding(.top, Spacing.xl)
 
-                    // Hours
                     hoursSection
                         .padding(.horizontal, Spacing.base)
                         .padding(.top, Spacing.xl)
@@ -198,11 +193,15 @@ struct RestaurantDetailView: View {
 
     private func toggleFavorite() {
         restaurant.isFavorite.toggle()
-        try? modelContext.save()
+        do {
+            try modelContext.save()
+        } catch {
+            restaurant.isFavorite.toggle()
+        }
     }
 
     private func dayName(_ index: Int) -> String {
-        ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"][safe: index] ?? "—"
+        Weekday(rawValue: index)?.shortName ?? "—"
     }
 }
 
@@ -273,10 +272,3 @@ struct FlowLayout: Layout {
     }
 }
 
-// MARK: - Array safe subscript
-
-extension Array {
-    subscript(safe index: Int) -> Element? {
-        indices.contains(index) ? self[index] : nil
-    }
-}

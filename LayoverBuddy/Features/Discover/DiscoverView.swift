@@ -48,14 +48,12 @@ struct DiscoverView: View {
                     if filteredRestaurants.isEmpty {
                         emptyState
                     } else {
-                        // Featured pick — full-width hero card
                         if let top = filteredRestaurants.first, activeFilters.isEmpty, searchText.isEmpty {
                             featuredCard(top)
                                 .padding(.horizontal, Spacing.base)
                                 .padding(.top, Spacing.xl)
                         }
 
-                        // Remaining list
                         LazyVStack(spacing: Spacing.md) {
                             ForEach(activeFilters.isEmpty && searchText.isEmpty
                                     ? Array(filteredRestaurants.dropFirst())
@@ -147,18 +145,14 @@ struct DiscoverView: View {
         Button(action: { selectedRestaurant = restaurant }) {
             VStack(alignment: .leading, spacing: 0) {
                 ZStack(alignment: .bottomLeading) {
-                    // Actual restaurant photo — falls back to the cuisine
-                    // color hero tile when no photo is bundled.
                     RestaurantPhotoHero(restaurant: restaurant, height: 220)
 
-                    // Gradient overlay
                     LinearGradient(
                         colors: [.clear, .black.opacity(0.75)],
                         startPoint: .center, endPoint: .bottom
                     )
                     .clipShape(RoundedRectangle(cornerRadius: Radius.lg))
 
-                    // Text overlay
                     VStack(alignment: .leading, spacing: 6) {
                         Label("Editor's Pick", systemImage: "star.fill")
                             .font(.teCaption)

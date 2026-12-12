@@ -1,7 +1,8 @@
 # Xcode
+build/
+DerivedData/
 *.xcuserdata/
 *.xcworkspace/xcuserdata/
-DerivedData/
 *.xccheckout
 *.moved-aside
 *.pbxuser
@@ -13,11 +14,21 @@ DerivedData/
 *.perspectivev3
 !default.perspectivev3
 xcuserdata/
-*.xcscheme
-!default.xcscheme
+*.hmap
+*.ipa
+*.dSYM
+*.dSYM.zip
 
-# Swift
+# Shared schemes live in xcshareddata and should be committed.
+# Do not ignore *.xcscheme — that pattern also hides them.
+
+# Swift Package Manager
 .build/
+.swiftpm/
+
+# Python checks
+__pycache__/
+*.pyc
 
 # macOS
 .DS_Store

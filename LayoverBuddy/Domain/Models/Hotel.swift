@@ -2,13 +2,26 @@ import Foundation
 import CoreLocation
 import MapKit
 
+/// Statute miles. MapKit and CoreLocation report meters.
+enum Miles {
+    static let meters: CLLocationDistance = 1609.34
+}
+
+/// Identity for a MapKit result: name plus coordinates rounded to ~10 meters.
+/// Shared by hotel and place search so the two dedupe keys can't drift.
+func mapItemKey(name: String, latitude: Double, longitude: Double) -> String {
+    let lat = String(format: "%.4f", latitude)
+    let lon = String(format: "%.4f", longitude)
+    return "\(name.lowercased())|\(lat)|\(lon)"
+}
+
 /// A hotel near an airport, as MapKit sees it.
 ///
 /// Deliberately thin: MapKit provides no prices, star ratings, or review
 /// scores, so this model has none. Never add a price, rating, or review
 /// count field here — a missing field is omitted in the UI, never faked.
 struct Hotel: Identifiable, Hashable {
-    let id = UUID()
+    var id: String { mapItemKey(name: name, latitude: latitude, longitude: longitude) }
     let name: String
     let address: String?
     let phoneNumber: String?
@@ -44,7 +57,7 @@ struct Hotel: Identifiable, Hashable {
 
         let hotelLocation = CLLocation(latitude: latitude, longitude: longitude)
         let airportLocation = CLLocation(latitude: airport.latitude, longitude: airport.longitude)
-        self.distanceMiles = hotelLocation.distance(from: airportLocation) / 1609.34
+        self.distanceMiles = hotelLocation.distance(from: airportLocation) / Miles.meters
     }
 
     private static func formattedAddress(from placemark: MKPlacemark) -> String? {

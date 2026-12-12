@@ -87,11 +87,14 @@ final class Restaurant {
         CLLocationCoordinate2D(latitude: latitude, longitude: longitude)
     }
 
+    /// Missing hours for today means closed, not open.
     var isOpenNow: Bool {
         let calendar = Calendar.current
         let now = Date()
-        let weekday = calendar.component(.weekday, from: now) - 1 // 0=Sun
-        guard let todayHours = openingHours.first(where: { $0.dayIndex == weekday }) else { return true }
+        guard let today = Weekday(rawValue: calendar.component(.weekday, from: now) - 1),
+              let todayHours = openingHours.first(where: { $0.dayIndex == today.rawValue }) else {
+            return false
+        }
         return todayHours.isOpen(at: now)
     }
 }
@@ -115,20 +118,49 @@ enum PriceRange: Int, Codable, CaseIterable {
     }
 }
 
+/// Seed `dayIndex` values. Sunday is 0, matching `Calendar` weekday minus one.
+enum Weekday: Int, Codable, CaseIterable {
+    case sunday = 0
+    case monday
+    case tuesday
+    case wednesday
+    case thursday
+    case friday
+    case saturday
+
+    var shortName: String {
+        switch self {
+        case .sunday: return "Sun"
+        case .monday: return "Mon"
+        case .tuesday: return "Tue"
+        case .wednesday: return "Wed"
+        case .thursday: return "Thu"
+        case .friday: return "Fri"
+        case .saturday: return "Sat"
+        }
+    }
+}
+
 struct DayHours: Codable {
-    var dayIndex: Int   // 0 = Sunday
-    var openHour: Int   // 24-hour
+    var dayIndex: Int
+    var openHour: Int
     var openMinute: Int
     var closeHour: Int
     var closeMinute: Int
 
+    /// Closed all day when open and close are the same minute (the seed uses
+    /// 0:00–0:00 for Chick-fil-A Sunday). A close earlier than the open wraps
+    /// past midnight.
     func isOpen(at date: Date) -> Bool {
         let calendar = Calendar.current
-        let hour   = calendar.component(.hour, from: date)
-        let minute = calendar.component(.minute, from: date)
-        let nowMinutes   = hour * 60 + minute
-        let openMinutes  = openHour * 60 + openMinute
+        let nowMinutes = calendar.component(.hour, from: date) * 60
+            + calendar.component(.minute, from: date)
+        let openMinutes = openHour * 60 + openMinute
         let closeMinutes = closeHour * 60 + closeMinute
-        return nowMinutes >= openMinutes && nowMinutes < closeMinutes
+        if openMinutes == closeMinutes { return false }
+        if closeMinutes > openMinutes {
+            return nowMinutes >= openMinutes && nowMinutes < closeMinutes
+        }
+        return nowMinutes >= openMinutes || nowMinutes < closeMinutes
     }
 }

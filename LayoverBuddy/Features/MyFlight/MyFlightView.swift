@@ -25,7 +25,6 @@ struct MyFlightView: View {
         NavigationStack {
             ScrollView {
                 VStack(alignment: .leading, spacing: Spacing.xl) {
-                    // Flight context card
                     flightInputCard
 
                     if showResults {
@@ -47,24 +46,8 @@ struct MyFlightView: View {
 
     // MARK: - Reachability model
 
-    /// Best-effort terminal match for the typed gate ("B22" -> Concourse B).
-    /// Returns nil when the gate doesn't map cleanly — never guesses.
     private var departureTerminal: TerminalInfo? {
-        guard let airport = selectedAirport else { return nil }
-        let gate = departingGate
-            .trimmingCharacters(in: .whitespacesAndNewlines)
-            .uppercased()
-        guard !gate.isEmpty else { return nil }
-        // Exact short-name prefix first ("B22" -> B, "T2" -> Terminal 2)
-        if let match = airport.terminals.first(where: { gate.hasPrefix($0.shortName.uppercased()) }) {
-            return match
-        }
-        // Single-letter concourse/terminal ("E8" -> Concourse E)
-        let firstLetter = String(gate.prefix(1))
-        return airport.terminals.first(where: {
-            $0.name.localizedCaseInsensitiveContains("concourse \(firstLetter)") ||
-            $0.name.localizedCaseInsensitiveContains("terminal \(firstLetter)")
-        })
+        selectedAirport?.terminal(matchingGate: departingGate)
     }
 
     /// Total minutes a stop at this restaurant costs:
@@ -273,25 +256,26 @@ struct MyFlightView: View {
         return "\(context)\(reachableSpots.count) \(noun) fit — quickest needs \(quickest) min."
     }
 
+    private var layoverWindow: LayoverWindow { LayoverWindow(layoverMinutes) }
+
     private var layoverTip: some View {
-        Group {
-            if layoverMinutes < 30 {
-                LayoverTip(icon: "bolt.fill", color: .teAccentRed,
-                           title: "Very tight",
-                           message: "The list below is what's actually reachable — it may be empty. Grab something packaged at a kiosk and move.")
-            } else if layoverMinutes < 60 {
-                LayoverTip(icon: "bolt.fill", color: .teAccent,
-                           title: "Quick bites only",
-                           message: "Only short walks and fast meals fit. The list below is what's actually reachable.")
-            } else if layoverMinutes < 90 {
-                LayoverTip(icon: "checkmark.circle.fill", color: .teAccentGreen,
-                           title: "Good window",
-                           message: "Quick-bite and casual spots that fit the math. Skip full table service.")
-            } else {
-                LayoverTip(icon: "star.fill", color: .teAccentGreen,
-                           title: "You have options",
-                           message: "Full sit-down restaurants are on the table — the list below fits your window.")
-            }
+        switch layoverWindow {
+        case .veryTight:
+            LayoverTip(icon: "bolt.fill", color: .teAccentRed,
+                       title: "Very tight",
+                       message: "The list below is what's actually reachable — it may be empty. Grab something packaged at a kiosk and move.")
+        case .quickBite:
+            LayoverTip(icon: "bolt.fill", color: .teAccent,
+                       title: "Quick bites only",
+                       message: "Only short walks and fast meals fit. The list below is what's actually reachable.")
+        case .casual:
+            LayoverTip(icon: "checkmark.circle.fill", color: .teAccentGreen,
+                       title: "Good window",
+                       message: "Quick-bite and casual spots that fit the math. Skip full table service.")
+        case .full:
+            LayoverTip(icon: "star.fill", color: .teAccentGreen,
+                       title: "You have options",
+                       message: "Full sit-down restaurants are on the table — the list below fits your window.")
         }
     }
 
@@ -335,17 +319,42 @@ struct MyFlightView: View {
 
     // MARK: - Helpers
 
-    private var layoverColor: Color {
-        if layoverMinutes < 30 { return .teAccentRed }
-        if layoverMinutes < 60 { return .teAccent }
-        return .teAccentGreen
+    private var layoverColor: Color { layoverWindow.color }
+
+    private var layoverLabel: String { layoverWindow.label }
+}
+
+/// One set of layover thresholds for the tip, the color, and the caption.
+private enum LayoverWindow {
+    case veryTight
+    case quickBite
+    case casual
+    case full
+
+    init(_ minutes: Int) {
+        switch minutes {
+        case ..<30: self = .veryTight
+        case ..<60: self = .quickBite
+        case ..<90: self = .casual
+        default: self = .full
+        }
     }
 
-    private var layoverLabel: String {
-        if layoverMinutes < 30 { return "Very tight — grab and go only" }
-        if layoverMinutes < 60 { return "Quick bites only" }
-        if layoverMinutes < 90 { return "Casual dining reachable" }
-        return "Full sit-down options available"
+    var color: Color {
+        switch self {
+        case .veryTight: return .teAccentRed
+        case .quickBite: return .teAccent
+        case .casual, .full: return .teAccentGreen
+        }
+    }
+
+    var label: String {
+        switch self {
+        case .veryTight: return "Very tight — grab and go only"
+        case .quickBite: return "Quick bites only"
+        case .casual: return "Casual dining reachable"
+        case .full: return "Full sit-down options available"
+        }
     }
 }
 

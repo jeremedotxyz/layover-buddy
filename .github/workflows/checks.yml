@@ -1,0 +1,17 @@
+name: checks
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  garden:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Replay historical mistakes
+        run: python3 scripts/check-garden.py --self-test
+      - name: Garden
+        run: python3 scripts/check-garden.py
+      - name: Restaurant images
+        run: python3 scripts/check-restaurant-images.py

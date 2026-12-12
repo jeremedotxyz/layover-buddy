@@ -1,22 +1,22 @@
 import Foundation
 import SwiftData
 
-actor SeedLoader {
-    static func loadIfNeeded(into modelContext: ModelContext) async throws {
-        try loadSync(into: modelContext)
-    }
+enum SeedLoadError: Error, CustomStringConvertible {
+    case missingResource
 
+    var description: String { "missing bundled seed_restaurants.json" }
+}
+
+enum SeedLoader {
     static func loadSync(into modelContext: ModelContext) throws {
         guard let url = Bundle.main.url(forResource: "seed_restaurants", withExtension: "json") else {
-            print("⚠️ seed_restaurants.json not found in bundle")
-            return
+            throw SeedLoadError.missingResource
         }
         let data = try Data(contentsOf: url)
         let seeds = try JSONDecoder().decode([SeedRestaurant].self, from: data)
 
-        // Seed only when the store is empty.
         let descriptor = FetchDescriptor<Restaurant>()
-        let count = (try? modelContext.fetchCount(descriptor)) ?? 0
+        let count = try modelContext.fetchCount(descriptor)
         if count == 0 {
             for seed in seeds {
                 modelContext.insert(seed.makeRestaurant())
@@ -25,14 +25,11 @@ actor SeedLoader {
             print("✅ Seeded \(seeds.count) restaurants")
         }
 
-        // Backfill imagery on every launch: installs seeded before logos/photos
-        // existed get them without the user deleting the app. Only writes when
-        // a value actually differs, so this is a no-op once caught up.
         try backfillImages(seeds: seeds, into: modelContext)
     }
 
-    /// Updates logoURL/photoURLs on existing rows from the seed file.
-    /// Runs on every launch; cheap no-op when everything already matches.
+    /// Copies logoURL/photoURLs onto rows seeded before imagery existed,
+    /// so those installs pick up photos without deleting the app.
     private static func backfillImages(seeds: [SeedRestaurant], into modelContext: ModelContext) throws {
         let descriptor = FetchDescriptor<Restaurant>()
         let existing = try modelContext.fetch(descriptor)
@@ -57,7 +54,8 @@ actor SeedLoader {
     }
 }
 
-// Decodable mirror (flat, matches JSON)
+/// Flat decode of seed_restaurants.json. `priceRange` is the enum, so an
+/// unknown dollar tier fails the load instead of becoming `.moderate`.
 private struct SeedRestaurant: Decodable {
     let id: String
     let name: String
@@ -66,7 +64,7 @@ private struct SeedRestaurant: Decodable {
     let nearGates: [String]
     let cuisine: String
     let cuisineTags: [String]
-    let priceRange: Int
+    let priceRange: PriceRange
     let rating: Double
     let reviewCount: Int
     let walkMinutesFromSecurity: Int?
@@ -91,7 +89,7 @@ private struct SeedRestaurant: Decodable {
             nearGates: nearGates,
             cuisine: cuisine,
             cuisineTags: cuisineTags,
-            priceRange: PriceRange(rawValue: priceRange) ?? .moderate,
+            priceRange: priceRange,
             rating: rating,
             reviewCount: reviewCount,
             walkMinutesFromSecurity: walkMinutesFromSecurity,

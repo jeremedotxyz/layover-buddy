@@ -6,7 +6,9 @@ import MapKit
 /// to sleep. Same rule as Hotel: no ratings, no review counts. MapKit
 /// doesn't provide them, so they don't exist here.
 struct Place: Identifiable, Hashable {
-    let id = UUID()
+    var id: String {
+        "\(category.rawValue)|\(mapItemKey(name: name, latitude: latitude, longitude: longitude))"
+    }
     let name: String
     let category: PlaceCategory
     let address: String?
@@ -32,7 +34,7 @@ struct Place: Identifiable, Hashable {
 
         let placeLocation = CLLocation(latitude: latitude, longitude: longitude)
         let hotelLocation = CLLocation(latitude: hotel.latitude, longitude: hotel.longitude)
-        self.distanceMiles = placeLocation.distance(from: hotelLocation) / 1609.34
+        self.distanceMiles = placeLocation.distance(from: hotelLocation) / Miles.meters
     }
 }
 
@@ -69,21 +71,20 @@ enum PlaceCategory: String, CaseIterable, Identifiable {
     }
 }
 
-/// The three grouped lists a hotel detail view shows.
+/// Places around a hotel, keyed by category so a new `PlaceCategory` case
+/// cannot forget its own list.
 struct NearbyHighlights {
-    var attractions: [Place] = []
-    var foodDrink: [Place] = []
-    var parks: [Place] = []
+    private var grouped: [PlaceCategory: [Place]]
+
+    init(grouped: [PlaceCategory: [Place]] = [:]) {
+        self.grouped = grouped
+    }
 
     var isEmpty: Bool {
-        attractions.isEmpty && foodDrink.isEmpty && parks.isEmpty
+        grouped.values.allSatisfy(\.isEmpty)
     }
 
     func places(for category: PlaceCategory) -> [Place] {
-        switch category {
-        case .attractions: return attractions
-        case .foodDrink: return foodDrink
-        case .parks: return parks
-        }
+        grouped[category] ?? []
     }
 }
