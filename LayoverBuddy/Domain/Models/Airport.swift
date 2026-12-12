@@ -178,4 +178,37 @@ extension Airport {
     static func find(_ code: String) -> Airport? {
         all.first { $0.code == code }
     }
+
+    /// Map a typed gate onto a terminal.
+    ///
+    /// Letter codes take a letter prefix plus digits ("B22" matches "B",
+    /// "E8" matches a concourse or terminal whose name contains that letter).
+    /// A code that already contains a digit matches only as a whole token,
+    /// so "T2" matches terminal T2 and "T12" does not.
+    /// Returns nil when the gate doesn't map.
+    func terminal(matchingGate rawGate: String) -> TerminalInfo? {
+        let gate = rawGate
+            .trimmingCharacters(in: .whitespacesAndNewlines)
+            .uppercased()
+        guard !gate.isEmpty else { return nil }
+        if let match = terminals.first(where: { gateMatches($0.shortName.uppercased(), gate: gate) }) {
+            return match
+        }
+        guard let first = gate.first, first.isLetter else { return nil }
+        let letter = String(first)
+        return terminals.first {
+            $0.name.localizedCaseInsensitiveContains("concourse \(letter)") ||
+            $0.name.localizedCaseInsensitiveContains("terminal \(letter)")
+        }
+    }
+
+    private func gateMatches(_ code: String, gate: String) -> Bool {
+        guard gate.hasPrefix(code), !code.isEmpty else { return false }
+        let rest = gate.dropFirst(code.count)
+        guard let next = rest.first else { return true }
+        if code.contains(where: \.isNumber) {
+            return !next.isNumber && !next.isLetter
+        }
+        return next.isNumber
+    }
 }

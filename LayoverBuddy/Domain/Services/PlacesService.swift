@@ -3,10 +3,10 @@ import MapKit
 
 /// Finds the top places to go around a hotel, grouped by category.
 ///
-/// Three parallel MapKit searches, one per category. Results keep MapKit's
-/// relevance order within each category — that ordering is the "top" in
-/// "top places". No ratings or review counts anywhere: MapKit doesn't
-/// provide them.
+/// One MapKit search per `PlaceCategory`, in parallel, so a new case is
+/// searched automatically. Results keep MapKit's relevance order within
+/// each category — that ordering is the "top" in "top places". No ratings
+/// or review counts anywhere: MapKit doesn't provide them.
 @MainActor
 @Observable
 final class PlacesService {
@@ -31,22 +31,44 @@ final class PlacesService {
         state = .loading
         highlights = NearbyHighlights()
 
-        async let attractions = searchCategory(.attractions, around: hotel)
-        async let foodDrink = searchCategory(.foodDrink, around: hotel)
-        async let parks = searchCategory(.parks, around: hotel)
-
-        let (attractionsResult, foodResult, parksResult) = await (attractions, foodDrink, parks)
-
-        highlights = NearbyHighlights(
-            attractions: attractionsResult,
-            foodDrink: foodResult,
-            parks: parksResult
-        )
-        state = highlights.isEmpty ? .empty : .loaded
+        let outcome = await searchAllCategories(around: hotel)
+        highlights = NearbyHighlights(grouped: outcome.places)
+        if highlights.isEmpty, let message = outcome.failure {
+            state = .failed(message)
+        } else {
+            state = highlights.isEmpty ? .empty : .loaded
+        }
     }
 
-    private func searchCategory(_ category: PlaceCategory, around hotel: Hotel) async -> [Place] {
-        let meters = Self.searchRadiusMiles * 1609.34
+    /// Successful categories are kept. When nothing came back and at least
+    /// one category threw, the search fails — a MapKit error used to look
+    /// like "nothing nearby".
+    private func searchAllCategories(around hotel: Hotel) async -> (places: [PlaceCategory: [Place]], failure: String?) {
+        await withTaskGroup(of: (PlaceCategory, [Place]?, String?).self) { group in
+            for category in PlaceCategory.allCases {
+                group.addTask { @MainActor in
+                    do {
+                        return (category, try await self.fetchCategory(category, around: hotel), nil)
+                    } catch {
+                        return (category, nil, error.localizedDescription)
+                    }
+                }
+            }
+            var places: [PlaceCategory: [Place]] = [:]
+            var failure: String?
+            for await (category, found, message) in group {
+                if let found {
+                    places[category] = found
+                } else if failure == nil {
+                    failure = message
+                }
+            }
+            return (places, failure)
+        }
+    }
+
+    private func fetchCategory(_ category: PlaceCategory, around hotel: Hotel) async throws -> [Place] {
+        let meters = Self.searchRadiusMiles * Miles.meters
         let region = MKCoordinateRegion(
             center: hotel.coordinate,
             latitudinalMeters: meters * 2,
@@ -58,21 +80,17 @@ final class PlacesService {
         request.region = region
         request.resultTypes = .pointOfInterest
 
-        do {
-            let response = try await MKLocalSearch(request: request).start()
-            var found: [Place] = []
-            var seen = Set<String>()
-            for item in response.mapItems {
-                let place = Place(mapItem: item, category: category, hotel: hotel)
-                guard place.distanceMiles <= Self.searchRadiusMiles else { continue }
-                let key = "\(place.name.lowercased())|\(String(format: "%.4f", place.latitude))|\(String(format: "%.4f", place.longitude))"
-                guard seen.insert(key).inserted else { continue }
-                found.append(place)
-                if found.count >= Self.maxResultsPerCategory { break }
-            }
-            return found
-        } catch {
-            return []
+        let response = try await MKLocalSearch(request: request).start()
+        var found: [Place] = []
+        var seen = Set<String>()
+        for item in response.mapItems {
+            let place = Place(mapItem: item, category: category, hotel: hotel)
+            guard place.distanceMiles <= Self.searchRadiusMiles else { continue }
+            let key = mapItemKey(name: place.name, latitude: place.latitude, longitude: place.longitude)
+            guard seen.insert(key).inserted else { continue }
+            found.append(place)
+            if found.count >= Self.maxResultsPerCategory { break }
         }
+        return found
     }
 }

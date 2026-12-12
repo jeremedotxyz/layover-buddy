@@ -31,7 +31,7 @@ final class HotelSearchService {
         state = .loading
         hotels = []
 
-        let meters = Self.searchRadiusMiles * 1609.34
+        let meters = Self.searchRadiusMiles * Miles.meters
         let region = MKCoordinateRegion(
             center: airport.coordinate,
             latitudinalMeters: meters * 2,
@@ -51,7 +51,7 @@ final class HotelSearchService {
             for item in response.mapItems {
                 let hotel = Hotel(mapItem: item, airport: airport)
                 guard hotel.distanceMiles <= Self.searchRadiusMiles else { continue }
-                let key = "\(hotel.name.lowercased())|\(String(format: "%.4f", hotel.latitude))|\(String(format: "%.4f", hotel.longitude))"
+                let key = mapItemKey(name: hotel.name, latitude: hotel.latitude, longitude: hotel.longitude)
                 guard seen.insert(key).inserted else { continue }
                 found.append(hotel)
             }

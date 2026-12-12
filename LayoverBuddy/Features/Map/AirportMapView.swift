@@ -38,7 +38,6 @@ struct AirportMapView: View {
                 .mapStyle(.standard(elevation: .realistic))
                 .ignoresSafeArea(edges: .top)
 
-                // Bottom sheet for selected restaurant
                 if let r = selectedRestaurant {
                     RestaurantMapCard(restaurant: r) {
                         selectedRestaurant = nil

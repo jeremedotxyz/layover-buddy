@@ -12,9 +12,11 @@ struct LayoverBuddyApp: App {
         } catch {
             fatalError("Failed to create ModelContainer: \(error)")
         }
-        // Load seed data synchronously on first launch
-        let context = container.mainContext
-        try? SeedLoader.loadSync(into: context)
+        do {
+            try SeedLoader.loadSync(into: container.mainContext)
+        } catch {
+            fatalError("Failed to load restaurant seed: \(error)")
+        }
     }
 
     var body: some Scene {

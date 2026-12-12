@@ -80,10 +80,10 @@ LayoverBuddy/
 ├── Data/
 │   └── Persistence/       SeedLoader
 ├── Design/
-│   ├── Components/        RestaurantCard, CuisineHeroTile, FilterChip, StarRating, MiniTag
-│   └── Tokens/            Colors, Typography, Spacing, Radius
+│   ├── Components/        RestaurantCard, CuisineHeroTile, RestaurantImageViews
+│   └── Tokens/            Colors, Typography, Spacing
 └── Resources/
-    ├── Assets.xcassets    AppIcon + te color set
+    ├── Assets.xcassets    AppIcon and color sets
     └── seed_restaurants.json
 ```
 
@@ -107,6 +107,18 @@ open LayoverBuddy.xcodeproj
 run on a simulator or device. the bundled seed loads automatically on first launch — no api key required to explore the app, and hotels load live from mapkit.
 
 the seed only loads into an empty database. if the seed changes, delete the app from the simulator and reinstall.
+
+## checks
+
+the pull request workflow runs three python checks. no xcode required.
+
+```bash
+python3 scripts/check-garden.py --self-test
+python3 scripts/check-garden.py
+python3 scripts/check-restaurant-images.py
+```
+
+`check-garden.py` fails the build when a footgun from this codebase comes back: a no-op seed actor, `try?` around a save or a seed load, a second copy of the mile conversion, a hardcoded editor's-pick list, or a full-line `//` comment that doesn't state a constraint (`///` is for real explanations, `// MARK:` for sections). `--self-test` replays those old snippets and expects each one to fail.
 
 ## limits
 
