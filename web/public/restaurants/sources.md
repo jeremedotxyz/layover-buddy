@@ -1,0 +1,669 @@
+# Restaurant image sources
+
+Bundled images for Layover Buddy. Each file's origin is recorded here for
+licensing traceability. Logos are the restaurants' real brand marks, sourced
+from official sites / press kits / Wikimedia Commons where possible. Photos
+are of the actual airport locations. No Google/Yelp listing photos were used.
+
+## Files
+
+- `305-pizza-logo.png` (logo) — 305 Pizza
+  - source: https://305pizza.com/
+  - note: Official site (GoDaddy-hosted brand asset); visually verified orange 305 Pizza circle mark
+- `800-degrees-pizza-logo.png` (logo) — 800 Degrees Pizza
+  - source: https://800degrees.com/wp-content/uploads/2023/09/800-logo-2x.png
+  - note: Official site. Short side 163.
+- `air-margaritaville-logo.png` (logo) — Air Margaritaville
+  - source: https://www.margaritaville.com/assets/c354e700/images/margaritaville-logo.svg
+  - note: Official Margaritaville site; WHITE version - invisible on light backgrounds, needs dark tile or color swap
+- `alidoro-logo.png` (logo) — Alidoro
+  - source: https://images.getbento.com/accounts/5d1779f63ba04c51573baf9b04643041/media/images/5286971498Alidoro_Lockup1.png?w=1200&fit=crop&auto=compress,format&cs=origin&crop=focal
+  - note: Official site (alidoronyc.com) via BentoBox.
+- `aspire-lounge-logo.png` (logo) — Aspire Lounge
+  - source: https://images.squarespace-cdn.com/content/v1/66f8d8fea42a346e9adf6951/fdfbe933-8469-4623-a976-21b26d4470c4/MilliCare+Australia+Client
+  - note: Real Aspire Airport Lounges brand logo ('ASPIRE AIRPORT LOUNGES'), carried on a third-party client's page (MilliCare Australia); aspirelounges.com itself returns 403. Covers both T2 and T4 entries (ont-aspire-lounge-terminal-2, ont-aspire-lounge-terminal-4)
+- `b-grill-by-boa-steakhouse-logo.png` (logo) — B Grill by BOA Steakhouse
+  - source: https://restaurantweeklv.org/wp-content/uploads/2026/04/BOA-Black-1.png
+  - note: BOA Steakhouse logo (wordmark + steak knife).
+- `bar-siena-logo.png` (logo) — Bar Siena
+  - source: https://barsiena.com/
+  - note: Official site
+- `barneys-beanery-logo.png` (logo) — Barney's Beanery
+  - source: https://play-lh.googleusercontent.com/ppZf58wJIrOFEH7KXGljV3jhfDrKb7cKMBR6X2pyVDTKY3mWTDDKBMXi4k0YtUpC_MQ=s512
+  - note: Restaurant's official app icon (Google Play listing).
+- `berghoff-cafe-logo.png` (logo) — Berghoff Cafe
+  - source: https://web.archive.org/web/20230304022051/https://www.theberghoff.com/
+  - note: Wayback Machine snapshot 2023-03-04 of theberghoff.com (live site returns 403); logo-white.svg, WHITE version - invisible on light backgrounds
+- `bessou-logo.png` (logo) — Bessou
+  - source: https://bessou.nyc/cdn/shop/files/Bessou_Logo_02_Blue_mobile.webp?v=1760019490
+  - note: Official site (bessou.nyc); converted webp to png.
+- `big-bowl-logo.png` (logo) — Big Bowl
+  - source: https://bigbowl.com/
+  - note: Official site; 180x134, below the ~200px short-side guideline but the only official asset found
+- `billy-goat-tavern-grill-logo.png` (logo) — Billy Goat Tavern & Grill
+  - source: https://billygoattavern.com/
+  - note: Official site (BG-Banner.png); 350x94, small
+- `border-grill-logo.png` (logo) — Border Grill
+  - source: https://media.lafoodbank.org/wp-content/uploads/2026/09/18135358/Border_Grill_Logo_with_Background_2026.png
+  - note: Border Grill logo (white script on black) via LA Food Bank chef page.
+- `bowery-meat-company-logo.jpg` (logo) — Bowery Meat Company
+  - source: https://usmark.s3.amazonaws.com/99256008
+  - note: USPTO trademark filing image (serial 99546159, filed Dec 13 2025) - stylized bull made of horizontal bars. Small: 320x290.
+- `brewed-logo.png` (logo) — Brewed
+  - source: https://static.spotapps.co/web/brewedfw--com/assets/header.png
+  - note: Official site (brewedfw.com) header image, cropped to the logo mark only; tagline excluded. Small: 345x129.
+- `brewery-x-logo.png` (logo) — Brewery X
+  - source: https://breweryx.com/ (Wix static media, full-res original)
+  - note: Official site (Wix static media). Covers both T2 and T4 entries (ont-brewery-x-terminal-2, ont-brewery-x-terminal-4)
+- `brindle-room-logo.jpg` (logo) — Brindle Room
+  - source: https://d28f3w0x9i80nq.cloudfront.net/restaurantImages/825fc6d8-2edb-4cb3-8063-91228dcb0a86/LOGOBLACKcopy.jpg
+  - note: Restaurant's own Toast ordering page logo.
+- `burrito-beach-logo.png` (logo) — Burrito Beach
+  - source: https://burritobeach.com/
+  - note: Official site
+- `cru-food-wine-bar-logo.png` (logo) — CRÚ Food & Wine Bar
+  - source: https://westvillagedallas.com/wp-content/uploads/2017/08/cru-logo-1.png
+- `cafe-versailles-logo.png` (logo) — Café Versailles
+  - source: https://www.versaillesrestaurant.com/
+  - note: Official site; 50th-anniversary variant (1971-2021)
+- `cantina-laredo-logo.jpg` (logo) — Cantina Laredo
+  - source: https://upload.wikimedia.org/wikipedia/en/4/42/Cantina_Laredo_Logo.jpg
+  - note: Wikipedia fair-use logo; converted from CMYK to RGB.
+- `chaya-sushi-logo.png` (logo) — Chaya Sushi
+  - source: https://flyindex.org/_astro/ChayaSushiLogo-1.yI2KIJx7_cSqtx.webp
+  - note: flyindex.org LAX restaurant directory logo asset; converted webp to png. Small: 240x240.
+- `chef-creole-logo.png` (logo) — Chef Creole
+  - source: https://chefcreole.com/store/wp-content/uploads/2024/08/CHEF-CREOLE.jpg
+  - note: Official site; marlin + 'CHEF CRÉOLE Seasoned Kitchen'
+- `chefs-of-the-caribbean-logo.png` (logo) — Chefs of the Caribbean
+  - source: http://chefsofthecaribbean.com/wp-content/uploads/2021/01/COTC-ADB-LOGO.png
+  - note: Official site
+- `chicago-cubs-bar-grill-logo.png` (logo) — Chicago Cubs Bar & Grill
+  - source: https://commons.wikimedia.org/wiki/File:Chicago_Cubs_logo.svg
+  - note: Wikimedia Commons; the bar's branding is the Cubs logo (red C in blue circle)
+- `chick-fil-a-logo.png` (logo) — Chick-fil-A
+  - source: https://commons.wikimedia.org/wiki/File:Chick-fil-A_Logo.svg
+  - note: Wikimedia Commons, public domain. Covers both T2 and T4 entries (ont-chick-fil-a-terminal-2, ont-chick-fil-a-terminal-4)
+- `corona-beach-house-logo.png` (logo) — Corona Beach House
+  - source: https://www.coronausa.com/cdn/shop/files/corona-blug-logo.svg?v=1692152646&width=200
+  - note: Corona (parent brand) official site; Corona beer logo used for the beach house concept
+- `cousins-bar-b-q-logo.png` (logo) — Cousin's Bar-B-Q
+  - source: https://cousinsbbq.com/media/2021/cousins.logo.500.png
+  - note: Official site.
+- `crowns-lax-logo.png` (logo) — Crowns LAX
+  - source: https://media0.giphy.com/avatars/Crowns_and_Hops/Q4tqAfljXxtt.png
+  - note: Parent brand Crowns & Hops Brewing Co. logo from the brand's own Giphy avatar (crownsandhops.com logo is SVG-only).
+- `deep-ellum-bar-kitchen-logo.png` (logo) — Deep Ellum Bar & Kitchen
+  - source: https://cooler-images.arryved.com/deep-ellum-texas/white-x-logo.png?width=1920&height=2184
+  - note: Deep Ellum Brewing Co. logo from the brewery's official site (deepellumbrewing.com). White version on transparency - needs a dark background.
+- `drew-pearsons-sports-88-logo.jpg` (logo) — Drew Pearson's Sports 88
+  - source: https://cintl.com/wp-content/uploads/2021/11/Drewpearson-sports88-LrG-768x576.jpg
+- `dunkin-logo.png` (logo) — Dunkin'
+  - source: https://commons.wikimedia.org/wiki/File:Dunkin%27_logo.svg
+  - note: Wikimedia Commons, public domain. Covers both T2 and T4 entries (ont-dunkin-terminal-2, ont-dunkin-terminal-4)
+- `eataly-logo.png` (logo) — Eataly
+  - source: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Eataly_-_logo_%28Italy%2C_2004%29.svg/960px-Eataly_-_logo_%28Italy%2C_2004%29.svg.png
+  - note: Wikimedia Commons; SVG rendered to PNG at 960px.
+- `einstein-bros-bagels-logo.png` (logo) — Einstein Bros. Bagels
+  - source: https://einsteinbros.com/
+  - note: Official site; 250x250
+- `estefan-kitchen-express-logo.png` (logo) — Estefan Kitchen Express
+  - source: https://site.estefankitchenexpress.com/img/logo_color.png
+  - note: Official site
+- `fieldtrip-logo.png` (logo) — FIELDTRIP
+  - source: https://images.sirved.com/ChIJp5kwBeFZwokR4sUE1kJv5WA/FytBMJ4PWG.png
+  - note: PR Newswire press-kit logo was 401-blocked; this Sirved copy of the same 'FIELDTRIP / RICE IS CULTURE' mark was used.
+- `flying-saucer-draught-emporium-logo.png` (logo) — Flying Saucer Draught Emporium
+  - source: https://marketing.untappd.com/wp-content/uploads/2025/04/flying-saucer-logo-001.png
+  - note: Untappd marketing case-study asset (brand is an Untappd client).
+- `gilbert-s-food-bar-logo.png` (logo) — Gilbert's Food Bar
+  - source: https://flyindex.org/ (original 404; file recovered via Meta fbcdn thumbnail cache)
+  - note: Third-party airport directory (flyindex.org); GRAYSCALE version of the Gilbert's Bakery parent logo ('Gilbert's BAKERY') - the food bar's parent brand; original URL 404, cached copy used
+- `goose-island-beer-company-logo.png` (logo) — Goose Island Beer Company
+  - source: https://gooseisland.com/
+  - note: Official site; clean official logo
+- `half-moon-empanadas-logo.png` (logo) — Half Moon Empanadas
+  - source: https://halfmoonempanadas.com/img/hme-logo-home.webp
+  - note: Official site
+- `home-run-inn-pizza-logo.png` (logo) — Home Run Inn Pizza
+  - source: https://homeruninnpizza.com/
+  - note: Official site
+- `homeboy-cafe-logo.png` (logo) — Homeboy Café
+  - source: https://flyindex.org/_astro/homeboy_500px_logo.B1HNOxRQ_ZKHhnH.webp
+  - note: flyindex.org LAX restaurant directory logo asset; converted webp to png. Small: 240x240.
+- `hub-51-logo.png` (logo) — Hub 51
+  - source: https://hub51chicago.com/
+  - note: Official site; WHITE version - invisible on light backgrounds
+- `hunt-fish-club-logo.jpg` (logo) — Hunt & Fish Club
+  - source: https://pbs.twimg.com/profile_images/850785860031270917/IZD5YkHh.jpg
+  - note: Restaurant's own X/Twitter profile avatar (shield crest).
+- `island-chicken-grill-logo.png` (logo) — Island Chicken Grill
+  - source: https://flyindex.org/ (original 404; file recovered via Meta fbcdn thumbnail cache)
+  - note: Third-party airport directory (flyindex.org); GRAYSCALE version, rooster + 'Island Chicken Grill - flavors of the caribbean'; original URL 404, cached copy used
+- `islander-bar-grill-logo.png` (logo) — Islander Bar & Grill
+  - source: https://flyindex.org/ (original 404; file recovered via Meta fbcdn thumbnail cache)
+  - note: Third-party airport directory (flyindex.org); GRAYSCALE version, 'ISLANDER BAR GRILL' + starfish; original URL 404, cached copy used
+- `jackson-soul-food-logo.png` (logo) — Jackson Soul Food
+  - source: https://flyindex.org/ (original 404; file recovered via Meta fbcdn thumbnail cache)
+  - note: Third-party airport directory (flyindex.org); 'JACKSON - THE SOUL FOOD EXPERIENCE' with J monogram; original URL 404, cached copy used
+- `jacobs-pickles-logo.png` (logo) — Jacob's Pickles
+  - source: https://images.getbento.com/accounts/dd1d1e89b49da233195a02479161e119/media/images/90697PH_JacobsPickle_Logo_White-cropped.png
+  - note: Official site (jacobspickles.com). White-on-transparent version - needs a dark background.
+- `kogi-bbq-logo.jpg` (logo) — Kogi BBQ
+  - source: https://pasadena.edu/news-and-events/events/images/centennial/kogi-bbq.jpg
+  - note: Kogi logo on orange gradient, via Pasadena City College event page (kogibbq.com connection-refused).
+- `ku-va-restaurant-bar-logo.png` (logo) — Ku-Va Restaurant & Bar
+  - source: https://order.toasttab.com/online/ku-va
+  - note: Restaurant's own Toast ordering page; BLACK-background version (woman silhouette + 'Ku-Va' script)
+- `la-carreta-logo.png` (logo) — La Carreta
+  - source: https://www.lacarreta.com/
+  - note: Official site
+- `la-tapenade-mediterranean-cafe-logo.png` (logo) — La Tapenade Mediterranean Café
+  - source: https://seeklogo.com/
+  - note: Seeklogo brand listing; green 'La Tapenade MEDITERRANEAN CAFÉ' + olive branch; visually verified
+- `leons-bagels-logo.png` (logo) — Leon's Bagels
+  - source: https://leonsbagels.com/cdn/shop/files/leons_block_logo_green.png?v=1785367259&width=600
+  - note: Official site. Short side 63 - wide thin wordmark.
+- `lorena-garcia-tapas-y-cocina-logo.png` (logo) — Lorena Garcia Tapas y Cocina
+  - source: https://assets.talentronic.com/brands/employers/logos/000/282/993/logo.png
+  - note: HMSHost (airport operator) careers brand logo.
+- `loteria-grill-logo.jpg` (logo) — Loteria Grill
+  - source: https://beb810ee40aa16b1894d.cdn6.editmysite.com/uploads/b/beb810ee40aa16b1894da19c29a0e23dd746039ebe0960f768803050dccf2a36/logoLoteria_1770260478.jpg?width=2400&optimize=medium
+  - note: Official ordering site (orderloteria.com). Neon-style logo on dark purple.
+- `love-shack-logo.png` (logo) — Love Shack
+  - source: https://upload.wikimedia.org/wikipedia/en/f/fe/The_Love_Shack_logo.png
+  - note: Wikipedia fair-use logo (Tim Love's Love Shack). Short side 129.
+- `maggianos-little-italy-logo.png` (logo) — Maggiano's Little Italy
+  - source: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Maggiano%27s_Little_Italy_Logo.svg/960px-Maggiano%27s_Little_Italy_Logo.svg.png
+  - note: Wikimedia Commons; SVG rendered to PNG at 960px.
+- `marathon-burger-logo.png` (logo) — Marathon Burger
+  - source: https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/9ca514b2-08dc-40ab-9e76-4f0a43caef1a/burger.png
+  - note: 'MARATHON Burger' wordmark. Official site (marathonburger.com) is JS-rendered with no extractable logo.
+- `native-by-nyesha-logo.jpg` (logo) — Native by Nyesha
+  - source: https://nativebynyesha.com/wp-content/uploads/2022/11/Native-by-Nyesha-Logo_Dark-Gray-scaled.jpg
+  - note: Official site.
+- `neirs-tavern-logo.jpg` (logo) — Neir's Tavern
+  - source: https://upload.wikimedia.org/wikipedia/en/a/a2/Neir%27s_Tavern_logo.jpg
+  - note: Wikipedia fair-use logo. Short side 187.
+- `nom-wah-logo.png` (logo) — Nom Wah
+  - source: https://images.squarespace-cdn.com/content/v1/685f0b9455de2873870167ed/6705c45a-3f15-4c68-a39e-5270ee0c9375/logo_nomwah-pms.png?format=1500w
+  - note: Official site (nomwah.com).
+- `nowitzki-logo.jpg` (logo) — Nowitzki
+  - source: https://image.resy.com/3/003/2/80237/f7de474c5e0e8f442857c16aae8a4013c27db170/jpg/16:9/800
+  - note: Restaurant's own Resy page image; copper 'n.' emblem on black.
+- `pappadeaux-seafood-kitchen-logo.png` (logo) — Pappadeaux Seafood Kitchen
+  - source: https://pappadeaux.com/app/themes/pappadeaux/images/logo-rs.png
+  - note: Official site. Same file also used for dfw-pappadeaux-c.
+- `pappasitos-cantina-logo.png` (logo) — Pappasito's Cantina
+  - source: https://pappascatering.com/app/uploads/2020/07/PappasitosLogo.png
+  - note: Pappas family official site (pappascatering.com).
+- `peach-palace-by-momofuku-logo.png` (logo) — Peach Palace by Momofuku
+  - source: https://www.datocms-assets.com/146637/1775762429-peach-palace-black-text-3.png?auto=compress,format
+  - note: Official Momofuku site asset (transparent PNG, black text).
+- `portillos-logo.png` (logo) — Portillo's
+  - source: https://upload.wikimedia.org/wikipedia/commons/9/94/Portillos.png
+  - note: Wikimedia Commons. Small: 283x102 - only freely licensed version found.
+- `publican-tavern-logo.png` (logo) — Publican Tavern
+  - source: https://thepublicanrestaurant.com/
+  - note: Official site (The Publican parent)
+- `r-j-grunts-logo.png` (logo) — R.J. Grunts
+  - source: https://img.cdn4dd.com/ (DoorDash CDN, proxy of the restaurant's DoorDash cover image)
+  - note: DoorDash CDN cover image carrying the real logo: orange western 'R.J. GRUNTS CHICAGO - 1971'; restaurant's own site unreachable
+- `hilltop-coffee-kitchen-logo.jpg` (logo) — Randy's Donuts and Hilltop Coffee + Kitchen
+  - source: https://toasttab.s3.amazonaws.com/restaurant_service/restaurants/7f0ba085-3839-4c14-8235-a8d2517c6a2c/Restaurant/139119fc-6bd1-4e2e-9831-42c67a15ddd1.jpg
+  - note: Hilltop Coffee + Kitchen stamp logo via the brand's Toast page. Co-branded location - Randy's logo is the companion entry above. File is 1.4MB; downscale before bundling if needed.
+- `randys-donuts-logo.png` (logo) — Randy's Donuts and Hilltop Coffee + Kitchen
+  - source: https://orders.randysdonuts.com/images/logo-randys.png
+  - note: Official ordering site. Co-branded location - Hilltop logo is the companion entry below.
+- `sammys-woodfired-pizza-logo.png` (logo) — Sammy's Woodfired Pizza
+  - source: https://cdn.doordash.com/media/restaurant/cover/Sammys-Woodfired-Pizza--Grill-NEW.png
+  - note: DoorDash cover logo.
+- `sergio-s-cuban-logo.png` (logo) — Sergio's Cuban
+  - source: https://sergios.com/
+  - note: Official site; same Sergio's logo used for both Sergio's Cuban and Sergio's GO
+- `sergio-s-go-logo.png` (logo) — Sergio's GO
+  - source: https://sergios.com/
+  - note: Official site; same Sergio's logo used for both Sergio's Cuban and Sergio's GO
+- `shake-shack-logo.png` (logo) — Shake Shack
+  - source: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Shake_Shack_logo.svg/960px-Shake_Shack_logo.svg.png
+  - note: Wikimedia Commons; SVG rendered to PNG at 960px.
+- `shula-s-bar-grill-logo.png` (logo) — Shula's Bar & Grill
+  - source: https://shulassteakhouse.com/wp-content/uploads/2025/12/SSH-Logo-Resized.webp
+  - note: Official site (Shula's Steak House parent); WHITE version - invisible on light backgrounds
+- `slapfish-logo.png` (logo) — Slapfish
+  - source: https://miamioh.edu/fsb/redhawk50/honorees-2024/images-logos/slapfish-logo.png
+  - note: Miami University (founder's alma mater) honoree logo page.
+- `sonny-bryans-smokehouse-logo.png` (logo) — Sonny Bryan's Smokehouse
+  - source: https://sonnybryans.com/wp-content/uploads/2025/05/logo.webp
+  - note: Official site; converted webp to png. Small: 256x50.
+- `stanley-s-blackhawks-kitchen-tap-logo.png` (logo) — Stanley's Blackhawks Kitchen & Tap
+  - source: https://do312.com/ (venue listing image)
+  - note: do312 venue image; circular 'Stanley's Kitchen & Tap' logo. Note: ORD location adds Blackhawks branding to the Stanley's mark
+- `subway-logo.png` (logo) — Subway
+  - source: https://commons.wikimedia.org/wiki/File:Subway_2016_logo.svg
+  - note: Wikimedia Commons, public domain
+- `summer-house-santa-monica-logo.png` (logo) — Summer House Santa Monica
+  - source: https://summerhousesm.com/ (official brand asset on Google Cloud Storage)
+  - note: Official brand asset; green 'SUMMER HOUSE SANTA MONICA'
+- `tx-mx-logo.png` (logo) — TX/MX
+  - source: https://images.servy.us/CursusMenuImages/5347-store_image-1745337885261.png
+  - note: DFW airport Grab/Servy ordering listing image for this exact location.
+- `tap-and-pour-logo.png` (logo) — Tap & Pour
+  - source: https://images.ctfassets.net/38z8fjm5i4nh/3pRSYq6c2EBs8NjigkqAGx/8badba748e74e8574a42815060db2f7d/Untitled_design__29_.png
+  - note: Same SSP 'Tap & Pour Gastropub' brand logo, from CVG Airport's site (cvgairport.com concession page); black side bars cropped. ONT listing is 'Tap & Pour Gastropub'
+- `the-dearborn-logo.png` (logo) — The Dearborn
+  - source: https://thedearborntavern.com/
+  - note: Official site; gold logo, low contrast on white
+- `the-halal-guys-logo.jpg` (logo) — The Halal Guys
+  - source: https://mma.prnewswire.com/media/2271823/THG_Logo.jpg
+  - note: PR Newswire press kit logo.
+- `the-hampton-social-logo.png` (logo) — The Hampton Social
+  - source: https://pbs.twimg.com/ (official X/Twitter profile picture)
+  - note: Official X profile pic; navy 'EST. The 2015 HAMPTON SOCIAL'
+- `the-italian-kitchen-by-wolfgang-puck-logo.jpg` (logo) — The Italian Kitchen by Wolfgang Puck
+  - source: https://media-cdn.harri.com/brands/641288/brand_background/8a6c836eb82d405fb8cc95df0b7aab2e/2400_1350.jpeg
+  - note: Wolfgang Puck brand mark (WP monogram + wordmark). Same mark also used for the LAX Kitchen by Wolfgang Puck.
+- `the-kitchen-by-wolfgang-puck-logo.jpg` (logo) — The Kitchen by Wolfgang Puck
+  - source: https://media-cdn.harri.com/brands/641288/brand_background/8a6c836eb82d405fb8cc95df0b7aab2e/2400_1350.jpeg
+  - note: Same Wolfgang Puck brand mark as the DFW Italian Kitchen entry (duplicate file).
+- `the-palm-bar-grille-logo.png` (logo) — The Palm Bar & Grille
+  - source: https://images.getbento.com/accounts/aeb53c8d11e6c8c1cb67dcce0b0356a8/media/images/11662palm-logo4x.png
+  - note: Official site (thepalm.com) - The Palm restaurant logo.
+- `the-salt-lick-bbq-logo.png` (logo) — The Salt Lick BBQ
+  - source: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Salt_Lick_BBQ_logo.svg/960px-Salt_Lick_BBQ_logo.svg.png
+  - note: Wikimedia Commons; SVG rendered to PNG at 960px.
+- `topgolf-swing-suite-logo.png` (logo) — Topgolf Swing Suite
+  - source: https://commons.wikimedia.org/wiki/File:Topgolf_logo_horizontal.svg
+  - note: Wikimedia Commons; PNG render of the SVG, black logo composited on white for verification
+- `tortas-frontera-logo.png` (logo) — Tortas Frontera
+  - source: https://tortasfrontera.com/wp-content/themes/bayless/images/logos/TortasFrontera_logo.png
+  - note: Official site; 331x82, below the ~200px short-side guideline but the only official asset found
+- `uptown-brasserie-logo.jpg` (logo) — Uptown Brasserie
+  - source: https://d3v0px0pttie1i.cloudfront.net/uploads/branding/logo/22e48799-7226-407b-a7b7-bc2f0423687a/opengraph_6467d58b.jpg?source=opengraph
+  - note: 'UPTOWN' wordmark with chevron. 480x250.
+- `urban-crave-logo.png` (logo) — Urban Crave
+  - source: https://oss-images.dragonpass.com.cn/uploadFile/undefined/20230720/02037f08-0ae7-467a-9d2c-3d8350400f75.png
+  - note: DragonPass (airport lounge-access directory) brand asset; 'URBAN CRAVE authentic street cuisine' - matches ONT listing tagline
+- `urth-caffe-bar-logo.png` (logo) — Urth Caffé & Bar
+  - source: https://media.redro.menu/mv2.1/urth-caffe/uc-sp/2023/04/25/20230425_schema-image.png
+- `wicker-park-seafood-sushi-logo.png` (logo) — Wicker Park Seafood & Sushi
+  - source: https://www.hmshost.com/images/brands/thumbnails/wickerpark.jpg
+  - note: HMSHost (operator) brand thumbnail; 'WICKER PARK SEAFOOD & SUSHI' on bamboo; 320x320
+- `bantam-and-biddy-logo.png` (logo) — atl-bantam-and-biddy
+  - source: https://images.squarespace-cdn.com/content/v1/6711422ebac72530274adf1f/1ed2ec6c-cf79-4131-b5d9-ec7b21b3a995/Primary+External+-+Full+Color+80.png?format=1500w
+  - note: Official site (Squarespace); converted WEBP->PNG
+- `cat-coras-kitchen-logo.png` (logo) — atl-cat-coras-kitchen
+  - source: https://roarhospitality.com/wp-content/uploads/2023/08/cat-cora_kitchen_1600x.webp
+  - note: Operator (Roar Hospitality) site; converted WEBP->PNG
+- `chicken-and-beer-logo.png` (logo) — atl-chicken-and-beer
+  - source: http://ludacrischickenandbeer.com/wp-content/uploads/2024/01/Ludacris-CB-Logo-2024.png
+  - note: Official site (Ludacris Chicken and Beer 2024 logo)
+- `grindhouse-killer-burgers-logo.png` (logo) — atl-grindhouse-killer-burgers
+  - source: https://images.seeklogo.com/logo-png/47/2/grindhouse-killer-burgers-logo-png_seeklogo-479978.png
+  - note: Seeklogo repository; visually verified as the Grindhouse mark
+- `johnnys-chicken-waffles-logo.png` (logo) — atl-johnnys-chicken-waffles
+  - source: https://images.getbento.com/accounts/a3d818c5298d70cd6921ab8cd712e736/media/images/80737Johnnys_hiphopchick_logo.png?w=1200&fit=fill&auto=compress,format&cs=origin&h=600&bg=EDEDF1&pad=100
+  - note: Official Bento ordering site
+- `lorena-garcia-tapas-atlanta-logo.png` (logo) — atl-lorena-garcia-tapas
+  - source: http://static1.squarespace.com/static/58e3efda59cc68d34c6af665/t/591b3e2f5016e1568ef6d473/1494957620565/lg+copy.png?format=1500w
+  - note: Chef Lorena Garcia official site wordmark (restaurant is named for the chef)
+- `low-country-new-southern-cuisine-logo.jpg` (logo) — atl-low-country
+  - source: https://tripledlife.com/wp-content/uploads/2024/02/lowcountry-steak-logo-1024x1024.jpg
+  - note: LowCountry Restaurants brand mark (New | Southern | Cuisine); official site's own logo file was edge-cropped, this clean version used instead
+- `mustard-seed-bbq-logo.jpg` (logo) — atl-mustard-seed-bbq
+  - source: https://img1.wsimg.com/isteam/ip/1d74777d-02e6-4cb3-aded-92c0f4cdca67/IMG_6311.jpeg
+  - note: MARGINAL: photo of the wooden 'The Mustard Seed Bar-B-Que' sign, not a clean logo file; bottom cropped, mouse cursor visible — coordinator to decide
+- `one-flew-south-logo.png` (logo) — atl-one-flew-south
+  - source: https://0dd7591.netsolhost.com/wordpressone/wp-content/uploads/2022/10/one-flew-south-logo-HORZ.png
+  - note: Official site WordPress uploads; restaurant's own logo
+- `the-original-el-taco-logo.png` (logo) — atl-original-el-taco
+  - source: https://usefirst.com/_next/image?url=https%3A%2F%2Fstorage.googleapis.com%2Fusefirst%2Favatars%2Frestaurant%2F7LA.png&w=3840&q=75
+  - note: UseFirst restaurant avatar; taco-shaped 'The Original el Taco' mark, visually verified
+- `paschals-logo.jpg` (logo) — atl-paschal
+  - source: https://cintl.com/wp-content/uploads/2021/11/Paschals-LrG-768x576.jpg
+  - note: Concessions International brands page; 'Paschal's Restaurant — The Legacy Continues'
+- `sweetwater-bar-grill-logo.png` (logo) — atl-sweetwater-bar-grill
+  - source: https://cdn.freebiesupply.com/logos/thumbs/2x/sweetwater-logo.png
+  - note: SweetWater Brewing logo on red field; logo-repo source, visually verified
+- `terrapin-taphouse-logo.jpg` (logo) — atl-terrapin-taphouse
+  - source: https://assets.untappd.com/site/brewery_logos_hd/brewery-354328_a80c6_hd.jpeg
+  - note: Untappd brewery logo; reads 'Terrapin Brewery and Taproom Atlanta, GA' — the taproom mark
+- `umaizushi-logo.png` (logo) — atl-umaizushi
+  - source: https://cdn.doordash.com/media/restaurant/cover/Umai-Sushi.png
+  - note: DoorDash cover image; 'UMAI modern japanese cuisine' mark, 440x230 — small but the only clean logo found
+- `varasanos-pizzeria-logo.jpg` (logo) — atl-varasanos-pizzeria
+  - source: https://varasanos.com/images/Logo2015.jpg
+  - note: Official site
+- `alta-strada-logo.png` (logo) — bos-alta-strada
+  - source: https://mosaicdistrict.com/wp-content/uploads/sites/12/2025/12/Alta-Strada-Black.png
+  - note: Mosaic District restaurant listing; black Alta Strada wordmark
+- `boston-harbor-distillery-logo.png` (logo) — bos-boston-harbor-distillery
+  - source: https://bostonharbordistillery.com/cdn/shop/files/Untitled_500_x_98_px_1.png?height=120&v=1786651700
+  - note: Official site header logo; 'Boston Harbor Distillery' script
+- `boston-public-market-logo.png` (logo) — bos-boston-public-market
+  - source: https://bostonpublicmarket.org/wp-content/uploads/2024/07/logo-bpm-crisp-png.webp
+  - note: Official site; wide thin wordmark 1228x52; converted WEBP->PNG
+- `cisco-brew-pub-logo.png` (logo) — bos-cisco-brew-pub
+  - source: https://images.squarespace-cdn.com/content/v1/61eece2d4fbafa01980fb0c8/6caf9efb-0f2e-402d-a176-8f27b88eb8e8/CiscoBrewers_Logo_Primary_Navy+%283%29.png?format=1500w
+  - note: Official site (Cisco Brewers primary navy logo)
+- `davios-northern-italian-steakhouse-logo.jpg` (logo) — bos-davios-northern-italian-steakhouse
+  - source: https://assets.simpleviewinc.com/sv-boston/image/fetch/c_limit,q_75,w_1200/https://assets.simpleviewinc.com/simpleview/image/upload/crm/boston/Davios-Seaport-logo0-092101b85056a36_092102ca-5056-a36a-06513c0f5d7599fc.jpg
+  - note: Meet Boston listing logo
+- `fox-and-flight-logo.png` (logo) — bos-fox-and-flight
+  - source: https://paradieslagardere.com/wp-content/uploads/2025/11/ff-1-1024x165.webp
+  - note: Operator (Paradies Lagardere) brands page; 'Fox & Flight by Chef Karen Akunowicz'; converted WEBP->PNG
+- `george-howell-coffee-logo.png` (logo) — bos-george-howell-coffee
+  - source: https://georgehowellcoffee.com/cdn/shop/files/logo-blue-4x.png?v=1761856309&width=480
+  - note: Official site (blue logo)
+- `harpoon-tap-room-logo.png` (logo) — bos-harpoon-tap-room
+  - source: https://harpoonbrewery.com/wp-content/uploads/2026/08/Harpoon-Seaport-Transparent.png
+  - note: Official site (Harpoon Brewery)
+- `kellys-roast-beef-logo.png` (logo) — bos-kellys-roast-beef
+  - source: https://static.olocdn.net/img/kellysroastbeefcatering/logo/logo-wide.png?v=1789417906
+  - note: Official ordering site logo
+- `legal-sea-foods-logo.png` (logo) — bos-legal-sea-foods
+  - source: https://upload.wikimedia.org/wikipedia/commons/2/2a/Legal-Sea-Foods-Master-Blue-Red-Logo.png
+  - note: Wikimedia Commons — trademarked logo, used under fair-use/trademark rules; check Commons license note on the file page
+- `lucca-logo.png` (logo) — bos-lucca
+  - source: https://www.luccaboston.com/wp-content/uploads/2016/02/lucc-2-1.png
+  - note: Official site; 300x133 — small, only logo file on the site
+- `mike-and-pattys-logo.png` (logo) — bos-mike-and-pattys
+  - source: https://e73c79618ff1da015b84.cdn6.editmysite.com/uploads/b/e73c79618ff1da015b842ba2db40f8f7f27c3bbc172f2b63b8b5d1561d835e69/m%26pflag2_1723767172.png?width=2400&optimize=medium
+  - note: Official site
+- `mikes-pastry-logo.png` (logo) — bos-mikes-pastry
+  - source: https://www.mikespastry.com/wp-content/uploads/2024/09/footer-logo.png
+  - note: Official site footer logo; small (245x75) — only logo file exposed on the site
+- `sam-adams-brewhouse-logo.png` (logo) — bos-sam-adams-brewhouse
+  - source: https://scabusa.org/sites/default/files/inline-images/SAM_Primary_LogoMark-02.png
+  - note: Samuel Adams primary logo mark (SCA USA site); the BOS brewhouse is Samuel Adams-branded
+- `stephanies-logo.png` (logo) — bos-stephanies-terminal-b
+  - source: https://images.getbento.com/accounts/f25cc09c01e6aa324cc252544a735d69/media/images/93894SON_Emblem_1994SON-01.png?w=1200&fit=fill&auto=compress,format&cs=origin&h=600&bg=EDEDF1&pad=100
+  - note: Official site (Bento og:image); 'Stephanie's on Newbury Est. 1994' emblem
+- `wow-bao-logo.png` (logo) — bos-wow-bao
+  - source: https://www.wowbao.com/wp-content/uploads/2024/11/WowBao_logo.webp
+  - note: Official site; converted WEBP->PNG
+- `bar-dough-logo.png` (logo) — den-bar-dough
+  - source: https://images.getbento.com/accounts/12c29625728940526331e336ef2c1494/media/images/71780logo1.svg
+  - note: Official site logo SVG, rasterized to PNG with CairoSVG at 800px wide
+- `breckenridge-brewery-logo.jpg` (logo) — den-breckenridge-brewery
+  - source: https://www.ballparkfestival.com/assets/images/logos/BreckenridgeBrewery500.jpg
+  - note: Festival lineup logo (official brewery site is Incapsula-blocked; distributor site timed out)
+- `cholon-modern-asian-logo.png` (logo) — den-cholon-modern-asian
+  - source: https://eatatden.com/wp-content/uploads/2025/09/Cholon_Logo.png
+  - note: DEN official dining site (Eat at DEN)
+- `denver-central-market-logo.png` (logo) — den-denver-central-market
+  - source: https://cdn.shopify.com/s/files/1/0750/9190/2779/files/Central_Market_Logo-min.png?v=1724840432
+  - note: Denver Central Market green roundel, hosted on a market vendor's Shopify; visually verified
+- `elways-logo.jpg` (logo) — den-elways
+  - source: https://cdn.5280.com/2014/03/elwayslogo.jpg
+  - note: 5280 magazine; Elway's wordmark
+- `maria-empanada-logo.png` (logo) — den-maria-empanada
+  - source: https://eatatden.com/wp-content/uploads/2025/09/MariaEmpanada_Logo.png
+  - note: DEN official dining site (Eat at DEN)
+- `mercantile-dining-and-provision-logo.jpg` (logo) — den-mercantile-dining
+  - source: https://cdn.5280.com/2014/03/logo2_0.jpg
+  - note: 5280 magazine; Mercantile logo
+- `mister-oso-logo.png` (logo) — den-mister-oso
+  - source: https://images.getbento.com/accounts/ed954980edb5e15d29f75aca87438c54/media/images/mo-logo.png?w=1000&fit=max&auto=compress,format&cs=origin&h=1000
+  - note: Official site
+- `mizu-sushi-izakaya-logo.jpg` (logo) — den-mizu-sushi-izakaya
+  - source: https://img1.wsimg.com/isteam/ip/508b1e83-4a1b-423a-b09a-9aee6a2c2c18/25DDAA45-212B-40DC-81AB-F70D85EABEFA.jpeg/:/rs=w:666,h:208,cg:true,m/cr=w:666,h:208/qt=q:95
+  - note: Official site
+- `new-belgium-brewing-logo.png` (logo) — den-new-belgium-brewing
+  - source: https://beerstreetjournal.com/wp-content/uploads/2010/11/New-Belgium-Logo.png
+  - note: Beer Street Journal; New Belgium bicycle badge, visually verified
+- `osteria-marco-logo.png` (logo) — den-osteria-marco
+  - source: https://www.osteriamarco.com/wp-content/uploads/2023/07/logo_osteria_marco.svg
+  - note: Official site logo SVG, rasterized to PNG with CairoSVG at 900px wide
+- `root-down-dia-logo.png` (logo) — den-root-down
+  - source: https://eatatden.com/wp-content/uploads/2025/09/RootDown_Logo.png
+  - note: DEN official dining site (Eat at DEN)
+- `salt-and-grinder-logo.png` (logo) — den-salt-grinder
+  - source: https://scrapsmilehigh.com/wp-content/uploads/ConcourseBLogos_Salt-Grinder.png
+  - note: Scrap Smile High DEN Concourse B logos; white/teal text on TRANSPARENT background — designed for dark backgrounds
+- `snooze-an-a-m-eatery-logo.png` (logo) — den-snooze
+  - source: https://scrapsmilehigh.com/wp-content/uploads/ConcourseBLogos_Snooze.png
+  - note: Scrap Smile High DEN Concourse B logos; orange 'Snooze AN A.M. EATERY'
+- `the-bindery-logo.png` (logo) — den-the-bindery
+  - source: https://eatatden.com/wp-content/uploads/2025/09/TheBindary_Logo.png
+  - note: DEN official dining site (Eat at DEN; file misspelled 'Bindary' upstream)
+- `tocabe-logo.png` (logo) — den-tocabe
+  - source: https://eatatden.com/wp-content/uploads/2025/09/TOCABE_Logo.png
+  - note: DEN official dining site (Eat at DEN)
+- `uncle-logo.png` (logo) — den-uncle-ramen
+  - source: https://eatatden.com/wp-content/uploads/2025/09/Uncle_logo-1.png
+  - note: DEN official dining site (Eat at DEN)
+- `williams-and-graham-logo.png` (logo) — den-williams-graham
+  - source: https://eatatden.com/wp-content/uploads/2025/09/WilliamsGraham_Logo.png
+  - note: DEN official dining site (Eat at DEN)
+- `ink-sack-logo.jpg` (logo) — ink.sack
+  - source: https://www.hmshost.com/images/brands/logos/inksack-logo.jpg
+  - note: HMSHost official brand page logo. Small: 180x100 - only version found.
+- `bambuza-vietnam-kitchen-logo.png` (logo) — pdx-bambuza-vietnam-kitchen
+  - source: https://static1.squarespace.com/static/55d8b2dfe4b0782c9df00070/t/5d9b78e9866cd62038f76b27/1586874029987/Icon-2color-leaves.png?format=1500w
+  - note: Bambuza leaf icon (og:image)
+- `blue-star-donuts-logo.png` (logo) — pdx-blue-star-donuts
+  - source: https://bluestardonuts.com/cdn/shop/files/BSD_Horizontal_Logo_840ff385-fed8-4fd0-9c6a-5eb6a02f77b2_1200x400.png?v=1784576711
+  - note: Official horizontal logo (1200px version)
+- `burgerville-logo.png` (logo) — pdx-burgerville
+  - source: https://www.burgerville.com/wp-content/themes/retrograde/img/logo.svg
+  - note: Official SVG, converted to PNG
+- `cafe-yumm-logo.png` (logo) — pdx-cafe-yumm
+  - source: https://keizerchamber.com/__l5e/assets-v1/5b42cd08-6e30-457c-906f-cdaee91f38d6/cafeyumm.png
+  - note: Real logo; official site unreachable, via Keizer Chamber
+- `capers-bistro-logo.png` (logo) — pdx-capers-bistro
+  - source: https://cdn.portofportland.com/stories-images/Concessions_Capers_logo3.jpg
+  - note: Port of Portland CDN logo
+- `cha-cha-cha-mexican-restaurant-logo.png` (logo) — pdx-cha-cha-cha
+  - source: https://img1.wsimg.com/isteam/ip/006b7c47-0def-4e92-ab46-1789f904bc45/blob.png/:/rs=h:600,cg:true,m/qt=q:95
+  - note: Site header logo (GoDaddy)
+- `deschutes-brewery-logo.png` (logo) — pdx-deschutes-brewery
+  - source: https://upload.wikimedia.org/wikipedia/commons/6/61/DeschutesBreweryLogoRed.jpg
+  - note: Wikimedia Commons, CC0
+- `evergreens-logo.png` (logo) — pdx-evergreens
+  - source: https://evergreens.com/wp-content/themes/evergreens/img/logo.svg
+  - note: Official SVG, converted to PNG
+- `good-coffee-logo.png` (logo) — pdx-good-coffee
+  - source: https://thegoodcoffee.company/cdn/shop/files/Good_Coffee_Primary_Mark_RGB_Color-Gold_Text_011026.png?v=1769836836
+  - note: Official primary mark (og:image)
+- `grassa-logo.png` (logo) — pdx-grassa
+  - source: http://static1.squarespace.com/static/5c325c575417fcc685d9a4f1/t/5c3267bdb8a0455ef9cfa27d/1546807238187/Grassa_Black2.jpg?format=1500w
+  - note: Official black logo (og:image)
+- `henrys-tavern-logo.png` (logo) — pdx-henrys-tavern
+  - source: https://images.getbento.com/accounts/af0963d395cbf301d048a2b5a123a6a6/media/images/RUI_HenrysTavernLogo_color.png
+  - note: Official color logo
+- `hopworks-logo.png` (logo) — pdx-hopworks
+  - source: https://d2pxm94gkd1wuq.cloudfront.net/BreweryLogos/Standard/807173684.hub.2018.gear.logo.rgb.png
+  - note: Hopworks gear logo; official site 403-blocked
+- `loyal-legion-logo.png` (logo) — pdx-loyal-legion
+  - source: https://images.squarespace-cdn.com/content/v1/69ef928cddb9ba6df96002d7/5ca25c68-23c7-419c-8bf7-4dc0829c7a9f/loyal-legion-logo-dark-copy-9.png?format=1500w
+  - note: Official dark logo
+- `mos-seafood-chowder-logo.png` (logo) — pdx-mos-seafood-chowder
+  - source: https://d2s742iet3d3t1.cloudfront.net/restaurants/restaurant-74579000000000000/restaurant_1745437258.png
+  - note: Mo's logo via Toast ordering (official ordering page)
+- `oven-and-shaker-logo.png` (logo) — pdx-oven-and-shaker
+  - source: https://images.getbento.com/accounts/b858a83459552031b6fe9362799afe6b/media/images/98574logo.png
+  - note: Official site logo (GetBento)
+- `screen-door-logo.png` (logo) — pdx-screen-door
+  - source: https://images.squarespace-cdn.com/content/v1/67b37703bc94e21d97726089/354bf98e-7d34-4dcd-8dd2-cecc3a1db017/screendoor-logo-blue.png?format=1500w
+  - note: Official blue logo
+- `straightaway-logo.png` (logo) — pdx-straightaway
+  - source: https://d2iiahg0ip5afn.cloudfront.net/logos/4316/444970174.saw.primarylogo.tricolornavy.tagline.png
+  - note: Straightaway primary logo; official site 403-blocked
+- `stumptown-coffee-logo.png` (logo) — pdx-stumptown-coffee
+  - source: https://www.stumptowncoffee.com/cdn/shop/files/logo_small.svg?v=1760582976
+  - note: Official SVG, converted to PNG
+- `tillamook-market-logo.png` (logo) — pdx-tillamook-market
+  - source: https://images.ctfassets.net/j8tkpy1gjhi5/5zi1gsgscsI46EmSbkrTv4/b27bb5ee3d7b37422362e07825006107/market-logo.svg
+  - note: Official Tillamook Market SVG, converted to PNG
+- `bambuza-vietnam-kitchen-bar-logo.png` (logo) — sea-bambuza-vietnam-kitchen
+  - source: https://exploresea.org/wp-content/uploads/2020/10/Bambuza-fulllockup-VKBar.svg
+  - note: Port of Seattle ExploreSEA logo (SVG->PNG)
+- `beechers-handmade-cheese-logo.png` (logo) — sea-beechers
+  - source: https://exploresea.org/wp-content/uploads/2021/01/Beechers_Logo_Hat_Traced.svg
+  - note: Port of Seattle ExploreSEA logo (SVG->PNG)
+- `capitol-hill-food-hall-logo.png` (logo) — sea-capitol-hill-food-hall
+  - source: https://exploresea.org/wp-content/uploads/2020/10/CapitolHillLogo_Seal.svg
+  - note: Port of Seattle ExploreSEA logo (SVG->PNG)
+- `floret-by-cafe-flora-logo.png` (logo) — sea-floret-by-cafe-flora
+  - source: https://exploresea.org/wp-content/uploads/2020/10/Floret_Main-Logo.svg
+  - note: Port of Seattle ExploreSEA logo (SVG->PNG)
+- `hachi-ko-logo.png` (logo) — sea-hachi-ko
+  - source: https://exploresea.org/wp-content/uploads/2020/10/Hachi-ko-LOGO-4cH.svg
+  - note: Port of Seattle ExploreSEA logo (SVG->PNG)
+- `le-grand-comptoir-logo.png` (logo) — sea-le-grand-comptoir
+  - source: https://exploresea.org/wp-content/uploads/2020/11/Le-Grand-Comptior_Mark_Standard_Gold.svg
+  - note: Port of Seattle ExploreSEA logo (SVG->PNG)
+- `loulou-market-and-bar-logo.png` (logo) — sea-loulou-market-and-bar
+  - source: https://exploresea.org/wp-content/uploads/2020/11/LouLou-Logo-Horizontal.svg
+  - note: Port of Seattle ExploreSEA logo (SVG->PNG)
+- `lucky-louie-fish-shack-logo.png` (logo) — sea-lucky-louie-fish-shack
+  - source: https://exploresea.org/wp-content/uploads/2020/11/Lucky-Louie-Logo-White-Oval-2018.svg
+  - note: Port of Seattle ExploreSEA logo (SVG->PNG); white-on-transparent
+- `mi-casa-cantina-logo.png` (logo) — sea-mi-casa-cantina
+  - source: https://exploresea.org/wp-content/uploads/2020/11/MiCasa_Logo_Traced.svg
+  - note: Port of Seattle ExploreSEA logo (SVG->PNG)
+- `nannys-northwest-bbq-logo.png` (logo) — sea-nannys-northwest-bbq
+  - source: https://img1.wsimg.com/isteam/ip/62edd69d-2487-4967-947f-8425374ff632/NBBQ%20Logo%20Use.png
+  - note: Official site logo (GoDaddy)
+- `ninth-and-pike-logo.png` (logo) — sea-ninth-and-pike
+  - source: https://exploresea.org/wp-content/uploads/2026/02/9thPike_K.svg
+  - note: Port of Seattle ExploreSEA logo (SVG->PNG)
+- `pallino-pastaria-logo.png` (logo) — sea-pallino-pastaria
+  - source: https://exploresea.org/wp-content/uploads/2020/11/pallino_ei_logo.svg
+  - note: Port of Seattle ExploreSEA logo (SVG->PNG)
+- `poke-to-the-max-logo.png` (logo) — sea-poke-to-the-max
+  - source: https://exploresea.org/wp-content/uploads/2020/11/Poke-to-the-Max-logo.svg
+  - note: Port of Seattle ExploreSEA logo (SVG->PNG)
+- `rel-lish-burger-lounge-logo.png` (logo) — sea-rel-lish-burger-lounge
+  - source: https://www.burgerlounge.com/assets/svg/fathead-bug-logo.svg
+  - note: Burger Lounge parent-brand bug logo (SVG->PNG); Rel'Lish is a Burger Lounge concept at SEA
+- `saltys-at-the-sea-logo.png` (logo) — sea-saltys-at-the-sea
+  - source: https://saltys.com/storagehalibut/2026/03/saltys_standard_logo_red-210x131-2.png
+  - note: Official logo; only 210x131 available on site (below 200px short-side target)
+- `seattle-beer-union-logo.png` (logo) — sea-seattle-beer-union
+  - source: https://exploresea.org/wp-content/uploads/2026/02/SEABeerUnion.svg
+  - note: Port of Seattle ExploreSEA logo (SVG->PNG)
+- `skillet-logo.png` (logo) — sea-skillet-concourse-c
+  - source: https://exploresea.org/wp-content/uploads/2020/11/Skillet-Logo-2.svg
+  - note: Port of Seattle ExploreSEA logo (SVG->PNG)
+- `taco-street-logo.png` (logo) — sea-taco-street
+  - source: https://img1.wsimg.com/isteam/ip/bba8cce3-b782-47f8-92e0-b5bc5a8c3f29/b25b25b8-5826-41c7-a872-002b521a900d.jpeg
+  - note: Site logo image (GoDaddy)
+- `1300-on-fillmore-logo.png` (logo) — sfo-1300-on-fillmore
+  - source: http://static1.squarespace.com/static/55824cb3e4b0344e147693b6/t/573a430727d4bd765271e7b6/1463436042950/1300_L_pt_rgb_1.png?format=1500w
+  - note: Official logo (og:image)
+- `amoura-logo.png` (logo) — sfo-amoura
+  - source: https://images.getbento.com/accounts/8495f07ec439e30f1fca444b5d123e9d/media/images/78045AMOURA_logo.png
+  - note: Official logo (GetBento)
+- `andale-mexican-kitchen-bar-logo.png` (logo) — sfo-andale-mexican
+  - source: https://images.squarespace-cdn.com/content/v1/59b9831bb07869d96fe0cf23/1584987297294-3IS9F1TSTZRE5U62UR7W/AndaleLogo_websiteArtboard+7%403x.png
+  - note: Official logo
+- `bacon-bacon-logo.png` (logo) — sfo-bacon-bacon
+  - source: https://c-p.rmcdn.net/65cbb3b886b41500520caf13/Favicon-72bced7a-be44-4a2a-9517-8620aeeae105_144.png
+  - note: Official bacon-strips favicon mark from baconbaconsf.com; only 144px available, no larger wordmark found (earlier 'Bacon Nation' logo was a different restaurant and was discarded)
+- `boudin-bakery-logo.png` (logo) — sfo-boudin-bakery
+  - source: https://boudinbakery.com/wp-content/themes/boudin/images/footer/emblem-2x.png
+  - note: Official footer emblem logo
+- `bun-mee-logo.png` (logo) — sfo-bun-mee
+  - source: https://bunmee.co/hs-fs/hubfs/Website/animated-bun-mee-logo-v3.gif?width=388&height=216&name=animated-bun-mee-logo-v3.gif
+  - note: Official animated logo GIF, first frame saved as PNG
+- `drakes-flyaway-logo.png` (logo) — sfo-drakes-flyaway
+  - source: https://upload.wikimedia.org/wikipedia/commons/a/a1/Drake%27s_Brewing_Company_logo.png
+  - note: Drake's Brewing Co. logo, Wikimedia Commons (parent brand of Drake's Flyaway)
+- `gotts-roadside-logo.png` (logo) — sfo-gotts-roadside
+  - source: https://images.getbento.com/accounts/1ec702daf8b9f16b96899c1e4c57a7b5/media/images/grs_picnictable_full_color_rgb_1500px300ppi.png
+  - note: Official picnic-table logo mark
+- `mama-gos-filipino-cuisine-logo.png` (logo) — sfo-mama-gos-filipino
+  - source: https://d2s742iet3d3t1.cloudfront.net/restaurants/restaurant-40101000000000000/restaurant_1671498627.png?size=small
+  - note: Mama Go's logo via Toast ordering (official ordering page; main site 500)
+- `mustards-bar-grill-logo.png` (logo) — sfo-mustards-bar-grill
+  - source: https://www.mustardsgrill.com/wp-content/uploads/2020/05/mustards-logo-large-1024x576.png
+  - note: Official large logo
+- `proposition-chicken-logo.png` (logo) — sfo-proposition-chicken
+  - source: https://images.squarespace-cdn.com/content/v1/6a3d6d036b701511d93ae1e4/aa3523be-78b5-4883-94ee-656ed2333bbe/PropChix-Logo-HighRez-removebg-preview+copy.png?format=1500w
+  - note: Official high-res logo (transparent bg)
+- `union-street-gastropub-logo.png` (logo) — sfo-union-street-gastropub
+  - source: https://images.squarespace-cdn.com/content/v1/6806794ae16fe6067b89c53c/60f6b330-dcf3-4a0b-baf7-13332ec4cbcf/Union-Logo-Black.png?format=1500w
+  - note: Official black logo
+- `wakaba-logo.png` (logo) — sfo-wakaba
+  - source: https://static.wixstatic.com/media/77c305_80ac30faa32b4e319f2af613d4380f98~mv2.png
+  - note: Official site logo image (Wix)
+- `ont-aspire-lounge-terminal-4-photo.jpg` (photo) — Aspire Lounge
+  - source: https://is.loungepair.com/cdn-cgi/image/fit=scale-down,format=auto,width=1200,quality=85,onerror=redirect/images-prod/images/aspire-lounge-terminal-4-ontario-airport/raw/e8v/LoungePair_ONT_Aspire_f3d0_1469dfa3.jpg?v=1790644612
+  - note: LoungePair (third-party lounge directory) photo explicitly labeled Aspire Lounge Terminal 4, Ontario Airport - seating area. Official aspirelounges.com returns 403 and flyontario.com returns 403, so no official-source photo was obtainable; this is the correctly-labeled T4 lounge interior
+- `mia-chef-creole-photo.jpg` (photo) — Chef Creole
+  - source: https://chefcreole.com/store/wp-content/uploads/2022/02/stewc2-2048x1320.jpg
+  - note: Official site; signature stew dish with cabbage and rice. Note: signature-dish photo from the restaurant's official site, not specifically photographed at the MIA location
+- `dfw-pappadeaux-a-photo.jpg` (photo) — Pappadeaux Seafood Kitchen
+  - source: https://garlandjournal.com/wp-content/uploads/2025/10/untitled-4-22-1024x576.png
+  - note: VERIFIED DFW Terminal A: storefront photo from Garland Journal article 'DFW airport changes are about customer satisfaction' (Oct 2025). Visible signage: 'Gates A25-A39', 'Relief Area - A29', 'Skylink connection to: B C D E'. Landscape.
+- `lax-randys-donuts-hilltop-coffee-photo.jpg` (photo) — Randy's Donuts and Hilltop Coffee + Kitchen
+  - source: https://upload.wikimedia.org/wikipedia/commons/d/d2/Randy%27s_Donuts_LAX_-_Feb_2024_-_Sarah_Stierch.jpg
+  - note: VERIFIED LAX Terminal 7: Wikimedia Commons, Sarah Stierch, Feb 7 2024, CC BY 4.0. Giant Randy's donut sign at the LAX location; Hilltop Coffee + Kitchen signage partially visible at left. Converted from MPO to plain JPEG. Landscape.
+- `ord-tortas-frontera-photo.jpg` (photo) — Tortas Frontera
+  - source: https://tortasfrontera.com/wp-content/uploads/2026/05/tortas_hero_2.png
+  - note: Official site hero image; professional shot of the signature torta on branded 'Anatomy of a Torta' paper. Tortas Frontera exists only at ORD (T1/T3/T5), so an official-site food photo is that airport's restaurant
+- `jfk-uptown-brasserie-photo.jpg` (photo) — Uptown Brasserie
+  - source: https://curtisnyc.com/wp-content/uploads/2023/03/Uptown-Brasserie-2.jpg-885x450-1.jpeg
+  - note: VERIFIED JFK Terminal 4: interior photo from Curtis NYC, the design firm behind the Uptown Brasserie T4 build (projects page). Bar, tarmac windows, gallery wall. Landscape.
+- `atl-one-flew-south-photo.jpg` (photo) — atl-one-flew-south
+  - source: https://atlantainternationalairport.org/wp-content/uploads/2026/09/dining-at-One-Flew-South.jpg
+  - note: Airport dining page photo; sushi bar with ONE FLEW SOUTH wall sign, gate E sign visible — verified ATL Concourse E
+- `bos-davios-northern-italian-steakhouse-photo.jpg` (photo) — bos-davios-northern-italian-steakhouse
+  - source: https://davios.com/sites/default/files/styles/background_image_xl_2x/public/images/Logan%20cropped.jpg?itok=Otq203n8
+  - note: Official Davio's Logan page photo; storefront with DAVIO'S NORTHERN ITALIAN STEAKHOUSE sign, dining room, tarmac windows — verified BOS Terminal C
+- `den-bar-dough-photo.jpg` (photo) — den-bar-dough
+  - source: https://cdn.5280.com/2023/05/WEB_Bar-Dough_Photo-courtesy-of-Denver-International-Airport.jpg
+  - note: DIA photo (EXIF copyright Denver International Airport 2024) via 5280; 'bar dough' bar signage, dining room — verified DEN Concourse C
+- `pdx-blue-star-donuts-photo.jpg` (photo) — pdx-blue-star-donuts
+  - source: https://momskoop.com/wp-content/uploads/2025/09/Blue-Star-Donuts-Portland-International-Airport.jpg
+  - note: Blue Star Donuts kiosk at PDX (storefront, 'BLUE STAR' sign, wood-slat canopy); photo from MomsKoop airport-restaurants article, file/context identify it as Portland International Airport; portrait orientation 800x1067
+- `sea-beechers-photo.jpg` (photo) — sea-beechers
+  - source: https://exploresea.org/wp-content/uploads/2024/06/Beechers-N_002_web.jpg
+  - note: Beecher's Handmade Cheese exterior at SEA (Concourse N), Port of Seattle ExploreSEA photo
+- `sfo-mustards-bar-grill-photo.jpg` (photo) — sfo-mustards-bar-grill
+  - source: https://www.flysfo.com/sites/default/files/styles/full_width_/public/2022-05/Boarding_G_Mustards_INT_1.jpg.webp?itok=59xTSYPs
+  - note: Customers at the bar of Mustards Grill, SFO International Terminal G; official SFO photo, WEBP converted to JPG
+
+## Missing logos
+
+- Aletitude (no usable logo found; gradient thumbnail fallback)
+- Atlanta Braves All Star Grill (no usable logo found; gradient thumbnail fallback)
+- Atlanta Stillhouse (no usable logo found; gradient thumbnail fallback)
+- Beecher's Handmade Cheese (no usable logo found; gradient thumbnail fallback)
+- Boston Bruins Bar (no usable logo found; gradient thumbnail fallback)
+- Cat Cora's Kitchen (no usable logo found; gradient thumbnail fallback)
+- Eat & Go Istanbul (no usable logo found; gradient thumbnail fallback)
+- Ecco (no usable logo found; gradient thumbnail fallback)
+- Farmerbrown (no usable logo found; gradient thumbnail fallback)
+- Galileo Bar & Grill (no usable logo found; gradient thumbnail fallback)
+- Grill & Vine (no usable logo found; gradient thumbnail fallback)
+- Hickory by Kent Rathbun (no usable logo found; gradient thumbnail fallback)
+- Jekyll Island Seafood Company (no usable logo found; gradient thumbnail fallback)
+- Juliett (no usable logo found; gradient thumbnail fallback)
+- Koi Palace Express (no usable logo found; gradient thumbnail fallback)
+- La Pausa (no usable logo found; gradient thumbnail fallback)
+- Lark Creek Grill (no usable logo found; gradient thumbnail fallback)
+- Le Grand Comptoir (no usable logo found; gradient thumbnail fallback)
+- Liquid Provisions (no usable logo found; gradient thumbnail fallback)
+- Ludacris' Chicken + Beer (no usable logo found; gradient thumbnail fallback)
+- Mi Casa Cantina (no usable logo found; gradient thumbnail fallback)
+- Mija Cantina & Tequila Bar (no usable logo found; gradient thumbnail fallback)
+- Mizu Sushi Izakaya (no usable logo found; gradient thumbnail fallback)
+- Monica's Mercato (no usable logo found; gradient thumbnail fallback)
+- O'Briens Restaurant & Bar (no usable logo found; gradient thumbnail fallback)
+- Pizza Vino (no usable logo found; gradient thumbnail fallback)
+- Point the Way Cafe (no usable logo found; gradient thumbnail fallback)
+- SEA-KO Korean Cuisine (no usable logo found; gradient thumbnail fallback)
+- Santarpio's Pizza (no usable logo found; gradient thumbnail fallback)
+- Santo (no usable logo found; gradient thumbnail fallback)
+- Smith Cove (no usable logo found; gradient thumbnail fallback)
+- Sojourner's Cafe (no usable logo found; gradient thumbnail fallback)
+- Soy & Sake (no usable logo found; gradient thumbnail fallback)
+- Spring Chicken (no usable logo found; gradient thumbnail fallback)
+- The Bindery (no usable logo found; gradient thumbnail fallback)
+- The Local @ JFK (no usable logo found; gradient thumbnail fallback)
+- Tony's Pizza Napoletana (no usable logo found; gradient thumbnail fallback)
+- Valencia Street Station (no usable logo found; gradient thumbnail fallback)
+- Viena (no usable logo found; gradient thumbnail fallback)

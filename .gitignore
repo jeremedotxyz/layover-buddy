@@ -30,5 +30,11 @@ xcuserdata/
 __pycache__/
 *.pyc
 
+# Web frontend
+web/node_modules/
+web/.next/
+web/.amplify/
+web/out/
+
 # macOS
 .DS_Store
