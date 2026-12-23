@@ -106,6 +106,14 @@ open LayoverBuddy.xcodeproj
 
 run on a simulator or device. the bundled seed loads automatically on first launch — no api key required to explore the app, and hotels load live from mapkit.
 
+the web frontend lives in `web/`. it uses the same airports and restaurant seed. hotel search stays on iOS.
+
+```bash
+cd web
+npm install
+npm run dev
+```
+
 the seed only loads into an empty database. if the seed changes, delete the app from the simulator and reinstall.
 
 ## checks
