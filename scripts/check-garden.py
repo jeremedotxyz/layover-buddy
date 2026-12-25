@@ -39,6 +39,12 @@ SCHEME_PATH = "LayoverBuddy.xcodeproj/xcshareddata/xcschemes/LayoverBuddy.xcsche
 BUILD_PATH = "build/LayoverBuddy.app"
 USERDATA_PATH = "LayoverBuddy.xcodeproj/xcuserdata/user.xcuserdatad"
 PYCACHE_PATH = "scripts/__pycache__/check-garden.cpython-312.pyc"
+WEB_SEED_LINK = "web/data/seed_restaurants.json"
+WEB_IMAGE_LINK = "web/public/restaurants"
+IOS_SEED = "LayoverBuddy/Resources/seed_restaurants.json"
+IOS_IMAGES = "LayoverBuddy/Resources/RestaurantImages"
+WEB_SEED_TARGET = "../../LayoverBuddy/Resources/seed_restaurants.json"
+WEB_IMAGE_TARGET = "../../LayoverBuddy/Resources/RestaurantImages"
 
 
 def swift_files(root):
@@ -407,6 +413,67 @@ def check_readme_typo(root):
     return []
 
 
+def web_present(root):
+    return (root / "web" / "package.json").is_file()
+
+
+def link_target(path):
+    if not path.is_symlink():
+        return None
+    return Path(path.readlink()).as_posix()
+
+
+def check_web_resource_copies(root):
+    if not web_present(root):
+        return []
+    problems = []
+    seed = root / WEB_SEED_LINK
+    images = root / WEB_IMAGE_LINK
+    ios_seed = root / IOS_SEED
+    ios_images = root / IOS_IMAGES
+    if not ios_seed.is_file():
+        problems.append(f"{IOS_SEED} is missing, so the web seed cannot point at it")
+    if not ios_images.is_dir():
+        problems.append(f"{IOS_IMAGES} is missing, so the web images cannot point at it")
+    seed_target = link_target(seed)
+    if seed_target != WEB_SEED_TARGET:
+        if seed.is_file() and not seed.is_symlink():
+            problems.append(
+                f"{WEB_SEED_LINK} is a second copy of the iOS seed; "
+                f"replace it with a symlink to {WEB_SEED_TARGET}"
+            )
+        else:
+            problems.append(
+                f"{WEB_SEED_LINK} must be a symlink to {WEB_SEED_TARGET}"
+            )
+    elif seed.resolve() != ios_seed.resolve():
+        problems.append(f"{WEB_SEED_LINK} does not resolve to {IOS_SEED}")
+    image_target = link_target(images)
+    if image_target != WEB_IMAGE_TARGET:
+        if images.is_dir() and not images.is_symlink():
+            problems.append(
+                f"{WEB_IMAGE_LINK} is a second copy of the iOS restaurant images; "
+                f"replace it with a symlink to {WEB_IMAGE_TARGET}"
+            )
+        else:
+            problems.append(
+                f"{WEB_IMAGE_LINK} must be a symlink to {WEB_IMAGE_TARGET}"
+            )
+    elif images.resolve() != ios_images.resolve():
+        problems.append(f"{WEB_IMAGE_LINK} does not resolve to {IOS_IMAGES}")
+    config = root / "web" / "next.config.ts"
+    if config.is_file():
+        text = config.read_text()
+        if "root:" not in text or ".." not in text:
+            problems.append(
+                "web/next.config.ts must set turbopack.root to the repo root "
+                "so the seed symlink outside web/ can resolve"
+            )
+    elif web_present(root):
+        problems.append("web/next.config.ts is missing")
+    return problems
+
+
 RULES = [
     ("noop_actor", check_noop_actor),
     ("swallowed_try", check_swallowed_try),
@@ -427,6 +494,7 @@ RULES = [
     ("featured_ids", check_featured_ids),
     ("restating_comments", check_restating_comments),
     ("readme_typo", check_readme_typo),
+    ("web_resource_copies", check_web_resource_copies),
 ]
 
 
@@ -693,6 +761,30 @@ def write_featured(root, historical):
     )
 
 
+def write_web_resources(root, historical):
+    write(root, "web/package.json", '{"name":"web"}\n')
+    write(root, IOS_SEED, "[]\n")
+    image_dir = root / IOS_IMAGES
+    image_dir.mkdir(parents=True, exist_ok=True)
+    (image_dir / "logo.png").write_bytes(b"png")
+    if historical:
+        write(root, WEB_SEED_LINK, "[]\n")
+        write(root, f"{WEB_IMAGE_LINK}/logo.png", "png")
+        write(root, "web/next.config.ts", "const nextConfig = {};\n")
+        return
+    seed = root / WEB_SEED_LINK
+    seed.parent.mkdir(parents=True, exist_ok=True)
+    seed.symlink_to(WEB_SEED_TARGET)
+    images = root / WEB_IMAGE_LINK
+    images.parent.mkdir(parents=True, exist_ok=True)
+    images.symlink_to(WEB_IMAGE_TARGET)
+    write(
+        root,
+        "web/next.config.ts",
+        'turbopack: { root: path.join(__dirname, "..") }\n',
+    )
+
+
 def self_test():
     failed = False
     checks = dict(RULES)
@@ -709,6 +801,9 @@ def self_test():
             elif name == "featured_ids":
                 write_featured(bad, historical=True)
                 write_featured(good, historical=False)
+            elif name == "web_resource_copies":
+                write_web_resources(bad, historical=True)
+                write_web_resources(good, historical=False)
             else:
                 materialize(bad, HISTORICAL[name])
                 materialize(good, FIXED[name])
