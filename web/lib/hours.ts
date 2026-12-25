@@ -1,9 +1,24 @@
 import type { DayHours, Restaurant } from "./types";
 
-const DAY_NAMES = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+/** Seed `dayIndex` values. Sunday is 0, matching `Date.getDay()`. */
+export type Weekday = 0 | 1 | 2 | 3 | 4 | 5 | 6;
+
+const WEEKDAY_SHORT: Record<Weekday, string> = {
+  0: "Sun",
+  1: "Mon",
+  2: "Tue",
+  3: "Wed",
+  4: "Thu",
+  5: "Fri",
+  6: "Sat",
+};
+
+function isWeekday(dayIndex: number): dayIndex is Weekday {
+  return Number.isInteger(dayIndex) && dayIndex >= 0 && dayIndex <= 6;
+}
 
 export function dayName(dayIndex: number): string {
-  return DAY_NAMES[dayIndex] ?? "Day";
+  return isWeekday(dayIndex) ? WEEKDAY_SHORT[dayIndex] : "—";
 }
 
 export function formatClock(hour: number, minute: number): string {
