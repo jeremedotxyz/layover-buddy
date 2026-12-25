@@ -16,7 +16,7 @@ pass.
 - `parallel_place_buckets` — place categories are not parallel stored arrays
 - `places_error_swallowed` — a failed place search must not look like an empty neighborhood
 - `mile_factor` — `1609.34` lives in one `Miles.meters`
-- `radius_single_source` — hotel radius strings come from the service constant
+- `radius_single_source` — hotel radius strings come from the service constant, including the web Stay page
 - `random_identity` — Hotel/Place ids are not random UUIDs
 - `dedupe_key` — coordinate rounding lives only in `mapItemKey`
 - `layover_thresholds` — layover cutovers live in `LayoverWindow`

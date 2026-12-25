@@ -1,11 +1,12 @@
 import { airports } from "@/lib/airports";
+import { HOTEL_SEARCH_RADIUS_MILES } from "@/lib/stay";
 
 export default function StayPage() {
   return (
     <div className="flex flex-col gap-4">
       <h1 className="text-3xl font-semibold tracking-tight">Stay</h1>
       <p className="max-w-2xl text-muted">
-        The iOS app finds hotels within 5 miles of the airport with Apple MapKit. This web app has no
+        The iOS app finds hotels within {HOTEL_SEARCH_RADIUS_MILES} miles of the airport with Apple MapKit. This web app has no
         MapKit key and does not invent hotel names, prices, or star ratings.
       </p>
       <p className="max-w-2xl text-muted">

@@ -341,6 +341,28 @@ def check_radius_source(root):
             problems.append(f"README is missing `{phrase}`, so the docs drifted from the service constants")
     if hotel_miles is None or place_miles is None or max_results is None or per_category is None:
         problems.append("a search radius or result cap constant was removed")
+    if web_present(root):
+        stay_page = root / "web/app/stay/page.tsx"
+        stay_lib = root / "web/lib/stay.ts"
+        if stay_page.is_file():
+            for line_no, line in enumerate(stay_page.read_text().splitlines(), 1):
+                if re.search(r"within \d+(?:\.\d+)? miles", line):
+                    problems.append(f"web/app/stay/page.tsx:{line_no}: hotel radius is hardcoded in a string")
+        if not stay_lib.is_file():
+            problems.append("web/lib/stay.ts is missing, so the stay page cannot share the iOS hotel radius")
+        else:
+            match = re.search(
+                r"HOTEL_SEARCH_RADIUS_MILES\s*=\s*([0-9]+(?:\.[0-9]+)?)",
+                stay_lib.read_text(),
+            )
+            if not match:
+                problems.append("web/lib/stay.ts is missing HOTEL_SEARCH_RADIUS_MILES")
+            elif hotel_miles is not None and float(match.group(1)) != hotel_miles:
+                problems.append(
+                    "web HOTEL_SEARCH_RADIUS_MILES drifted from HotelSearchService.searchRadiusMiles"
+                )
+        if stay_page.is_file() and "HOTEL_SEARCH_RADIUS_MILES" not in stay_page.read_text():
+            problems.append("web stay page does not read HOTEL_SEARCH_RADIUS_MILES")
     return problems
 
 
@@ -791,6 +813,12 @@ def write_radius(root, historical):
             'Text("no hotels within 5 miles")\n',
         )
         write(root, "README.md", "hotels within 5 miles\n")
+        write(root, "web/package.json", '{"name":"web"}\n')
+        write(
+            root,
+            "web/app/stay/page.tsx",
+            "The iOS app finds hotels within 5 miles of the airport.\n",
+        )
     else:
         write(
             root,
@@ -809,6 +837,17 @@ def write_radius(root, historical):
                 "capped at 20\n"
                 "up to 5 per group\n"
             ),
+        )
+        write(root, "web/package.json", '{"name":"web"}\n')
+        write(
+            root,
+            "web/lib/stay.ts",
+            f"export const HOTEL_SEARCH_RADIUS_MILES = {miles};\n",
+        )
+        write(
+            root,
+            "web/app/stay/page.tsx",
+            "hotels within {HOTEL_SEARCH_RADIUS_MILES} miles\n",
         )
 
 
