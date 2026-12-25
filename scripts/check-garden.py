@@ -514,6 +514,21 @@ def link_target(path):
     return Path(path.readlink()).as_posix()
 
 
+def check_web_ci(root):
+    if not web_present(root):
+        return []
+    workflow = root / ".github/workflows/checks.yml"
+    if not workflow.is_file():
+        return ["garden CI workflow is missing, so the web app is not linted or built"]
+    text = workflow.read_text()
+    problems = []
+    if "npm run lint" not in text:
+        problems.append("garden CI does not run `npm run lint` in web/")
+    if "npm run build" not in text:
+        problems.append("garden CI does not run `npm run build` in web/")
+    return problems
+
+
 def check_web_seed_cast(root):
     problems = []
     for path, text in read_web(root):
@@ -611,6 +626,7 @@ RULES = [
     ("web_resource_copies", check_web_resource_copies),
     ("web_lint_suppressions", check_web_lint_suppressions),
     ("web_seed_cast", check_web_seed_cast),
+    ("web_ci", check_web_ci),
 ]
 
 
@@ -740,6 +756,10 @@ HISTORICAL = {
     "web_seed_cast": {
         "web/lib/restaurants.ts": "export const restaurants = seed as Restaurant[];\n",
     },
+    "web_ci": {
+        "web/package.json": '{"name":"web"}\n',
+        ".github/workflows/checks.yml": "jobs:\n  garden:\n    steps:\n      - run: python3 scripts/check-garden.py\n",
+    },
 }
 
 FIXED = {
@@ -859,6 +879,14 @@ FIXED = {
     },
     "web_seed_cast": {
         "web/lib/restaurants.ts": "export const restaurants = parseRestaurants(seed);\n",
+    },
+    "web_ci": {
+        "web/package.json": '{"name":"web"}\n',
+        ".github/workflows/checks.yml": (
+            "jobs:\n  garden:\n    steps:\n"
+            "      - run: npm run lint\n"
+            "      - run: npm run build\n"
+        ),
     },
 }
 

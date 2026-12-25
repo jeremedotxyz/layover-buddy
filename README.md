@@ -118,7 +118,7 @@ the seed only loads into an empty database. if the seed changes, delete the app 
 
 ## checks
 
-the pull request workflow runs three python checks. no xcode required.
+the pull request workflow runs three python checks. no xcode required. When `web/` is present, the same `garden` job also runs `npm run lint` and `npm run build`.
 
 ```bash
 python3 scripts/check-garden.py --self-test

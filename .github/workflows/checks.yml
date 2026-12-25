@@ -15,3 +15,16 @@ jobs:
         run: python3 scripts/check-garden.py
       - name: Restaurant images
         run: python3 scripts/check-restaurant-images.py
+      - uses: actions/setup-node@v4
+        if: hashFiles('web/package.json') != ''
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - name: Web lint and build
+        if: hashFiles('web/package.json') != ''
+        working-directory: web
+        run: |
+          npm ci
+          npm run lint
+          npm run build
