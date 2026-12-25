@@ -31,3 +31,5 @@ pass.
 - `web_resource_copies` — `web/` must not keep a second copy of the iOS seed,
   restaurant images, or `sources.md`. Those paths are symlinks to
   `LayoverBuddy/Resources/`.
+- `web_lint_suppressions` — `eslint-disable` is not used to keep raw `<img>` tags.
+  Local seed files go through `next/image`.
