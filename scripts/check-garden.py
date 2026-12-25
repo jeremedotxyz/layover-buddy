@@ -61,6 +61,29 @@ def read_swift(root):
     return files
 
 
+def web_source_files(root):
+    base = root / "web"
+    if not base.is_dir():
+        return []
+    files = []
+    for path in sorted(base.rglob("*")):
+        if not path.is_file():
+            continue
+        if path.suffix not in {".ts", ".tsx", ".js", ".mjs"}:
+            continue
+        if "node_modules" in path.parts or ".next" in path.parts:
+            continue
+        files.append(path)
+    return files
+
+
+def read_web(root):
+    files = []
+    for path in web_source_files(root):
+        files.append((path.relative_to(root).as_posix(), path.read_text()))
+    return files
+
+
 def rel(root, path):
     return path.relative_to(root).as_posix()
 
@@ -209,6 +232,13 @@ def check_weekday_parallel(root):
             problems.append(f"{path}: weekday names are a parallel array indexed by a raw int")
         if "subscript(safe" in text:
             problems.append(f"{path}: safe subscript papers over an untyped index")
+    for path, text in read_web(root):
+        if (
+            '["Sun", "Mon"' in text
+            or "['Sun', 'Mon'" in text
+            or "DAY_NAMES[dayIndex]" in text
+        ):
+            problems.append(f"{path}: weekday names are a parallel array indexed by a raw int")
     return problems
 
 
@@ -541,6 +571,10 @@ HISTORICAL = {
             '["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"][safe: index]\n'
             "subscript(safe index: Int) -> Element? { nil }\n"
         ),
+        "web/lib/hours.ts": (
+            'const DAY_NAMES = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];\n'
+            "return DAY_NAMES[dayIndex] ?? \"Day\";\n"
+        ),
     },
     "missing_hours_assume_open": {
         "LayoverBuddy/Restaurant.swift": (
@@ -606,6 +640,10 @@ FIXED = {
     },
     "weekday_parallel_array": {
         "LayoverBuddy/Detail.swift": "Weekday(rawValue: index)?.shortName ?? \"—\"\n",
+        "web/lib/hours.ts": (
+            "const WEEKDAY_SHORT: Record<Weekday, string> = { 0: \"Sun\", 1: \"Mon\" };\n"
+            "return isWeekday(dayIndex) ? WEEKDAY_SHORT[dayIndex] : \"—\";\n"
+        ),
     },
     "missing_hours_assume_open": {
         "LayoverBuddy/Restaurant.swift": (
