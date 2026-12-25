@@ -453,6 +453,17 @@ def link_target(path):
     return Path(path.readlink()).as_posix()
 
 
+def check_web_seed_cast(root):
+    problems = []
+    for path, text in read_web(root):
+        if re.search(r"\bas Restaurant\[\]", text) or re.search(r"seed as Restaurant", text):
+            problems.append(
+                f"{path}: seed JSON is asserted as Restaurant[] instead of parsed; "
+                "unknown price tiers would slip through"
+            )
+    return problems
+
+
 def check_web_lint_suppressions(root):
     problems = []
     for path, text in read_web(root):
@@ -538,6 +549,7 @@ RULES = [
     ("readme_typo", check_readme_typo),
     ("web_resource_copies", check_web_resource_copies),
     ("web_lint_suppressions", check_web_lint_suppressions),
+    ("web_seed_cast", check_web_seed_cast),
 ]
 
 
@@ -638,6 +650,9 @@ HISTORICAL = {
             '<img src={logo} alt="" />\n'
         ),
     },
+    "web_seed_cast": {
+        "web/lib/restaurants.ts": "export const restaurants = seed as Restaurant[];\n",
+    },
 }
 
 FIXED = {
@@ -721,6 +736,9 @@ FIXED = {
         "web/components/RestaurantCard.tsx": (
             '<Image src={logo} alt="" fill sizes="80px" />\n'
         ),
+    },
+    "web_seed_cast": {
+        "web/lib/restaurants.ts": "export const restaurants = parseRestaurants(seed);\n",
     },
 }
 
