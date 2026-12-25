@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { FavoriteButton } from "@/components/FavoriteButton";
@@ -28,8 +29,9 @@ export default async function RestaurantPage({ params }: PageProps<"/eat/[id]">)
         Back to eat
       </Link>
       {photo ? (
-        // eslint-disable-next-line @next/next/no-img-element
-        <img src={photo} alt="" className="h-56 w-full rounded-3xl object-cover sm:h-72" />
+        <div className="relative h-56 w-full overflow-hidden rounded-3xl sm:h-72">
+          <Image src={photo} alt="" fill sizes="100vw" className="object-cover" />
+        </div>
       ) : null}
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div>

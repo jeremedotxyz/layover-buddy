@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { imageSrc } from "@/lib/restaurants";
 import { priceSymbol } from "@/lib/hours";
@@ -21,12 +22,12 @@ export function RestaurantCard({
     >
       <div className="relative h-20 w-20 shrink-0 overflow-hidden rounded-xl bg-background">
         {logo || photo ? (
-          // Seed images are local files copied from the iOS app.
-          // eslint-disable-next-line @next/next/no-img-element
-          <img
+          <Image
             src={logo ?? photo ?? ""}
             alt=""
-            className="h-full w-full object-contain"
+            fill
+            sizes="80px"
+            className="object-contain"
           />
         ) : (
           <div className="flex h-full items-center justify-center text-xs text-muted">

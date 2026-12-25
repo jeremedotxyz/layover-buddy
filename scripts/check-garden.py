@@ -453,6 +453,18 @@ def link_target(path):
     return Path(path.readlink()).as_posix()
 
 
+def check_web_lint_suppressions(root):
+    problems = []
+    for path, text in read_web(root):
+        for line_no, line in enumerate(text.splitlines(), 1):
+            if "eslint-disable" in line:
+                problems.append(
+                    f"{path}:{line_no}: lint suppression hides a Next.js image warning; "
+                    "use next/image for local seed files"
+                )
+    return problems
+
+
 def check_web_resource_copies(root):
     if not web_present(root):
         return []
@@ -525,6 +537,7 @@ RULES = [
     ("restating_comments", check_restating_comments),
     ("readme_typo", check_readme_typo),
     ("web_resource_copies", check_web_resource_copies),
+    ("web_lint_suppressions", check_web_lint_suppressions),
 ]
 
 
@@ -619,6 +632,12 @@ HISTORICAL = {
     "readme_typo": {
         "README.md": "AppIcon + te color set\n",
     },
+    "web_lint_suppressions": {
+        "web/components/RestaurantCard.tsx": (
+            "// eslint-disable-next-line @next/next/no-img-element\n"
+            '<img src={logo} alt="" />\n'
+        ),
+    },
 }
 
 FIXED = {
@@ -697,6 +716,11 @@ FIXED = {
     },
     "readme_typo": {
         "README.md": "AppIcon and color sets\n",
+    },
+    "web_lint_suppressions": {
+        "web/components/RestaurantCard.tsx": (
+            '<Image src={logo} alt="" fill sizes="80px" />\n'
+        ),
     },
 }
 
