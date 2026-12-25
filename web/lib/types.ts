@@ -23,7 +23,7 @@ export type Restaurant = {
   latitude: number;
   longitude: number;
   logoURL: string | null;
-  photoURLs?: string[] | null;
+  photoURLs: string[];
   openingHours: DayHours[];
   isMobileOrder: boolean;
   isLocalFavorite: boolean;

@@ -33,3 +33,5 @@ pass.
   `LayoverBuddy/Resources/`.
 - `web_lint_suppressions` — `eslint-disable` is not used to keep raw `<img>` tags.
   Local seed files go through `next/image`.
+- `web_seed_cast` — seed JSON is parsed, not asserted as `Restaurant[]`. An unknown
+  price tier fails the load, matching iOS `SeedLoader`.
