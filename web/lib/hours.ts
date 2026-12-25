@@ -1,4 +1,4 @@
-import type { DayHours, Restaurant } from "./types";
+import type { DayHours, PriceRange, Restaurant } from "./types";
 
 /** Seed `dayIndex` values. Sunday is 0, matching `Date.getDay()`. */
 export type Weekday = 0 | 1 | 2 | 3 | 4 | 5 | 6;
@@ -49,11 +49,11 @@ export function isOpenAt(restaurant: Restaurant, date: Date): boolean {
   return nowMinutes >= openMinutes || nowMinutes < closeMinutes;
 }
 
-export function priceSymbol(priceRange: number): string {
+export function priceSymbol(priceRange: PriceRange): string {
   return "$".repeat(priceRange);
 }
 
-export function priceLabel(priceRange: number): string {
+export function priceLabel(priceRange: PriceRange): string {
   switch (priceRange) {
     case 1:
       return "Under $15";
@@ -61,7 +61,7 @@ export function priceLabel(priceRange: number): string {
       return "$15–30";
     case 3:
       return "$30–60";
-    default:
+    case 4:
       return "$60+";
   }
 }

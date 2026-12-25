@@ -222,6 +222,14 @@ def check_price_coercion(root):
     for path, text in read_swift(root):
         if "?? .moderate" in text:
             problems.append(f"{path}: unknown price tiers are coerced to .moderate")
+    for path, text in read_web(root):
+        if "function priceLabel" in text and re.search(
+            r"default:\s*return \"\$60\+\"", text
+        ):
+            problems.append(
+                f"{path}: unknown price tiers are coerced to $60+; "
+                "switch on PriceRange and handle case 4"
+            )
     return problems
 
 
@@ -590,6 +598,14 @@ HISTORICAL = {
     },
     "price_coercion": {
         "LayoverBuddy/Seed.swift": "priceRange: PriceRange(rawValue: priceRange) ?? .moderate,\n",
+        "web/lib/hours.ts": (
+            "export function priceLabel(priceRange: number): string {\n"
+            "  switch (priceRange) {\n"
+            "    default:\n"
+            '      return "$60+";\n'
+            "  }\n"
+            "}\n"
+        ),
     },
     "weekday_parallel_array": {
         "LayoverBuddy/Detail.swift": (
@@ -671,6 +687,13 @@ FIXED = {
     },
     "price_coercion": {
         "LayoverBuddy/Seed.swift": "priceRange: priceRange,\n",
+        "web/lib/hours.ts": (
+            "export function priceLabel(priceRange: PriceRange): string {\n"
+            "  switch (priceRange) {\n"
+            '    case 4: return "$60+";\n'
+            "  }\n"
+            "}\n"
+        ),
     },
     "weekday_parallel_array": {
         "LayoverBuddy/Detail.swift": "Weekday(rawValue: index)?.shortName ?? \"—\"\n",
