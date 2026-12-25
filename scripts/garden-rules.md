@@ -9,7 +9,7 @@ pass.
 - `noop_actor` — an actor with no instance state does nothing
 - `swallowed_try` — `try?` hides a failed save or seed load
 - `seed_failure_returns` — a missing seed file must throw
-- `price_coercion` — unknown price tiers must not become `.moderate`
+- `price_coercion` — unknown price tiers must not become `.moderate` or `$60+`
 - `weekday_parallel_array` — weekday names are not a raw-int array, in Swift or in `web/`
 - `missing_hours_assume_open` — missing hours today means closed
 - `hours_window` — equal open/close is closed all day; a close before open wraps
