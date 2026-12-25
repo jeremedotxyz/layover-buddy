@@ -257,6 +257,9 @@ def check_missing_hours_open(root):
     for path, text in read_swift(root):
         if re.search(r"isOpenNow[\s\S]{0,400}return true", text):
             problems.append(f"{path}: a restaurant with no hours today is treated as open")
+    for path, text in read_web(root):
+        if re.search(r"isOpenAt[\s\S]{0,400}if \(!hours\) return true", text):
+            problems.append(f"{path}: a restaurant with no hours today is treated as open")
     return problems
 
 
@@ -274,6 +277,16 @@ def check_hours_window(root):
             )
     if not saw:
         problems.append("DayHours.isOpen is missing")
+    for path, text in read_web(root):
+        if "function isOpenAt" not in text:
+            continue
+        if "openMinutes === closeMinutes" not in text:
+            problems.append(
+                f"{path}: isOpenAt treats a closed-all-day window as a normal range "
+                "and does not wrap past midnight"
+            )
+        if "nowMinutes >= openMinutes || nowMinutes < closeMinutes" not in text:
+            problems.append(f"{path}: isOpenAt does not wrap a close that is earlier than the open")
     return problems
 
 
@@ -401,6 +414,14 @@ def check_gate_prefix(root):
         problems.append("gate matching uses hasPrefix on the short name, so T12 selects terminal T1")
     if "departingGate" in blob and r"code.contains(where: \.isNumber)" not in blob:
         problems.append("gate matching lost the digit-boundary check")
+    web_blob = "\n".join(text for _, text in read_web(root))
+    if "function gateMatches" in web_blob or "function terminalMatchingGate" in web_blob:
+        if "gate.startsWith(code)" in web_blob and '[...code].some((ch) => ch >= "0" && ch <= "9")' not in web_blob:
+            problems.append(
+                "web gate matching uses startsWith on the short name, so T12 selects terminal T1"
+            )
+        if '[...code].some((ch) => ch >= "0" && ch <= "9")' not in web_blob:
+            problems.append("web gate matching lost the digit-boundary check")
     return problems
 
 
@@ -656,11 +677,22 @@ HISTORICAL = {
             "    return todayHours.isOpen(at: now)\n"
             "}\n"
         ),
+        "web/lib/hours.ts": (
+            "export function isOpenAt(restaurant, date) {\n"
+            "  const hours = restaurant.openingHours.find((item) => item.dayIndex === today);\n"
+            "  if (!hours) return true;\n"
+            "}\n"
+        ),
     },
     "hours_window": {
         "LayoverBuddy/Restaurant.swift": (
             "func isOpen(at date: Date) -> Bool {\n"
             "    return nowMinutes >= openMinutes && nowMinutes < closeMinutes\n"
+            "}\n"
+        ),
+        "web/lib/hours.ts": (
+            "export function isOpenAt(restaurant, date) {\n"
+            "  return nowMinutes >= openMinutes && nowMinutes < closeMinutes;\n"
             "}\n"
         ),
     },
@@ -685,6 +717,12 @@ HISTORICAL = {
     },
     "gate_prefix": {
         "LayoverBuddy/MyFlight.swift": "let departingGate = \"\"\nif gate.hasPrefix($0.shortName.uppercased()) {}\n",
+        "web/lib/airports.ts": (
+            "function gateMatches(code, gate) {\n"
+            "  return gate.startsWith(code);\n"
+            "}\n"
+            "export function terminalMatchingGate() {}\n"
+        ),
     },
     "restating_comments": {
         "LayoverBuddy/Detail.swift": "// Hero\nheroSection\n",
@@ -742,6 +780,12 @@ FIXED = {
             "    return today.isOpen\n"
             "}\n"
         ),
+        "web/lib/hours.ts": (
+            "export function isOpenAt(restaurant, date) {\n"
+            "  const hours = restaurant.openingHours.find((item) => item.dayIndex === today);\n"
+            "  if (!hours) return false;\n"
+            "}\n"
+        ),
     },
     "hours_window": {
         "LayoverBuddy/Restaurant.swift": (
@@ -751,6 +795,15 @@ FIXED = {
             "        return nowMinutes >= openMinutes && nowMinutes < closeMinutes\n"
             "    }\n"
             "    return nowMinutes >= openMinutes || nowMinutes < closeMinutes\n"
+            "}\n"
+        ),
+        "web/lib/hours.ts": (
+            "export function isOpenAt(restaurant, date) {\n"
+            "  if (openMinutes === closeMinutes) return false;\n"
+            "  if (closeMinutes > openMinutes) {\n"
+            "    return nowMinutes >= openMinutes && nowMinutes < closeMinutes;\n"
+            "  }\n"
+            "  return nowMinutes >= openMinutes || nowMinutes < closeMinutes;\n"
             "}\n"
         ),
     },
@@ -780,6 +833,16 @@ FIXED = {
             "    if code.contains(where: \\.isNumber) { return false }\n"
             "    return gate.hasPrefix(code)\n"
             "}\n"
+        ),
+        "web/lib/airports.ts": (
+            "function gateMatches(code, gate) {\n"
+            "  if (!gate.startsWith(code)) return false;\n"
+            '  if ([...code].some((ch) => ch >= "0" && ch <= "9")) {\n'
+            "    return false;\n"
+            "  }\n"
+            "  return true;\n"
+            "}\n"
+            "export function terminalMatchingGate() {}\n"
         ),
     },
     "restating_comments": {
