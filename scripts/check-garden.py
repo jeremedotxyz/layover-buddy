@@ -73,6 +73,8 @@ def web_source_files(root):
             continue
         if "node_modules" in path.parts or ".next" in path.parts:
             continue
+        if path.name == "next-env.d.ts":
+            continue
         files.append(path)
     return files
 
@@ -446,21 +448,29 @@ def check_featured_ids(root):
     return problems
 
 
+def restating_comment_problems(path, text, allow_mark):
+    problems = []
+    for line_no, line in enumerate(text.splitlines(), 1):
+        if not re.match(r"\s*//(?!/)", line):
+            continue
+        if re.search(r"\S.*//", line) and not line.strip().startswith("//"):
+            continue
+        comment = re.sub(r"^\s*//\s*", "", line).strip()
+        if allow_mark and comment.startswith("MARK:"):
+            continue
+        lowered = comment.lower()
+        if any(token in lowered for token in WHY_TOKENS):
+            continue
+        problems.append(f"{path}:{line_no}: comment restates the next line (`{comment}`)")
+    return problems
+
+
 def check_restating_comments(root):
     problems = []
     for path, text in read_swift(root):
-        for line_no, line in enumerate(text.splitlines(), 1):
-            if not re.match(r"\s*//(?!/)", line):
-                continue
-            if re.search(r"\S.*//", line) and not line.strip().startswith("//"):
-                continue
-            comment = re.sub(r"^\s*//\s*", "", line).strip()
-            if comment.startswith("MARK:"):
-                continue
-            lowered = comment.lower()
-            if any(token in lowered for token in WHY_TOKENS):
-                continue
-            problems.append(f"{path}:{line_no}: comment restates the next line (`{comment}`)")
+        problems.extend(restating_comment_problems(path, text, allow_mark=True))
+    for path, text in read_web(root):
+        problems.extend(restating_comment_problems(path, text, allow_mark=False))
     return problems
 
 
@@ -678,6 +688,7 @@ HISTORICAL = {
     },
     "restating_comments": {
         "LayoverBuddy/Detail.swift": "// Hero\nheroSection\n",
+        "web/lib/flight.ts": "// Return false\nreturn false;\n",
     },
     "readme_typo": {
         "README.md": "AppIcon + te color set\n",
@@ -773,6 +784,7 @@ FIXED = {
     },
     "restating_comments": {
         "LayoverBuddy/Images.swift": "// Folder reference preserves the subdirectory in the bundle.\n",
+        "web/lib/flight.ts": "/** ORD T5 is recorded on the airport note; re-security still follows hasConnectedTerminals. */\n",
     },
     "readme_typo": {
         "README.md": "AppIcon and color sets\n",
