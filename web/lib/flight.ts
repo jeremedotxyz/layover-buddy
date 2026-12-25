@@ -24,8 +24,7 @@ export function needsResecurity(
   departingGate: string,
 ): boolean {
   if (airport.hasConnectedTerminals) {
-    // ORD still has a T5 exception recorded on the airport note. The iOS model
-    // only adds the re-security penalty when terminals are not connected.
+    /** ORD still has a T5 exception recorded on the airport note. The iOS model only adds the re-security penalty when terminals are not connected. */
     return false;
   }
   const departure = terminalMatchingGate(airport, departingGate);

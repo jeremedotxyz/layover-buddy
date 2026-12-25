@@ -23,7 +23,7 @@ pass.
 - `gate_prefix` — a short name with a digit matches only as a whole token
 - `gitignore` — shared schemes stay commitable; build products stay ignored
 - `featured_ids` — editor's picks come from the rating sort, not a hardcoded set
-- `restating_comments` — a full-line `//` must state a constraint, or be `// MARK:`
+- `restating_comments` — a full-line `//` must state a constraint, or be `// MARK:`. The same rule applies to `web/` sources; web explanations use `/** */`.
 - `readme_typo` — README does not say `te color set`
 
 ## Web rules
