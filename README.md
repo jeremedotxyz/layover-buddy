@@ -126,7 +126,7 @@ python3 scripts/check-garden.py
 python3 scripts/check-restaurant-images.py
 ```
 
-`check-garden.py` fails the build when a footgun from this codebase comes back: a no-op seed actor, `try?` around a save or a seed load, a second copy of the mile conversion, a hardcoded editor's-pick list, or a full-line `//` comment that doesn't state a constraint (`///` is for real explanations, `// MARK:` for sections). `--self-test` replays those old snippets and expects each one to fail.
+`check-garden.py` fails the build when a footgun from this codebase comes back: a no-op seed actor, `try?` around a save or a seed load, a second copy of the mile conversion, a hardcoded editor's-pick list, a full-line `//` comment that doesn't state a constraint (`///` is for real explanations, `// MARK:` for sections), or a second committed copy of the iOS seed or restaurant images under `web/`. The rule list lives in `scripts/garden-rules.md`. `--self-test` replays those old snippets and expects each one to fail.
 
 ## limits
 
